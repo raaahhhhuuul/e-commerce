@@ -1,0 +1,215 @@
+const express = require('express');
+const cors = require('cors');
+const helmet = require('helmet');
+const morgan = require('morgan');
+const compression = require('compression');
+const cookieParser = require('cookie-parser');
+const rateLimit = require('express-rate-limit');
+const path = require('path');
+require('dotenv').config();
+
+const app = express();
+const PORT = process.env.PORT || 5000;
+
+// Rate limiting
+const limiter = rateLimit({
+  windowMs: 15 * 60 * 1000, // 15 minutes
+  max: 100, // limit each IP to 100 requests per windowMs
+  message: 'Too many requests from this IP, please try again later.'
+});
+
+// Middleware
+app.use(helmet());
+app.use(cors({
+  origin: process.env.FRONTEND_URL || 'http://localhost:3000',
+  credentials: true
+}));
+app.use(compression());
+app.use(morgan('combined'));
+app.use(express.json({ limit: '10mb' }));
+app.use(express.urlencoded({ extended: true, limit: '10mb' }));
+app.use(cookieParser());
+app.use('/api/', limiter);
+
+// Static files for uploads
+app.use('/uploads', express.static(path.join(__dirname, '../uploads')));
+
+// Mock analytics data
+const mockAnalytics = {
+  totalRevenue: 125000,
+  totalOrders: 450,
+  totalCustomers: 320,
+  averageOrderValue: 277.78,
+  topProducts: [
+    { name: 'iPhone 15 Pro', totalSales: 25000, totalQuantity: 25 },
+    { name: 'MacBook Pro M3', totalSales: 18000, totalQuantity: 8 },
+    { name: 'Samsung Galaxy S24', totalSales: 15000, totalQuantity: 30 }
+  ],
+  categoryPerformance: [
+    { category: 'Electronics', totalSales: 85000, totalQuantity: 120 },
+    { category: 'Accessories', totalSales: 25000, totalQuantity: 200 },
+    { category: 'Gadgets', totalSales: 15000, totalQuantity: 50 }
+  ],
+  lastUpdated: new Date().toISOString()
+};
+
+// Mock notifications
+const mockNotifications = [
+  {
+    id: 'notif_1',
+    type: 'new_order',
+    message: 'New order placed: ORD-000001 - $299.99',
+    timestamp: new Date(Date.now() - 5 * 60 * 1000),
+    read: false
+  },
+  {
+    id: 'notif_2',
+    type: 'sales_milestone',
+    message: 'Sales milestone reached: $125,000 in 30d',
+    timestamp: new Date(Date.now() - 15 * 60 * 1000),
+    read: false
+  },
+  {
+    id: 'notif_3',
+    type: 'hadoop_job_completed',
+    message: 'Hadoop analysis completed: sales-trends - Results available',
+    timestamp: new Date(Date.now() - 30 * 60 * 1000),
+    read: true
+  }
+];
+
+// API Routes
+app.get('/health', (req, res) => {
+  res.json({ 
+    status: 'OK', 
+    timestamp: new Date().toISOString(),
+    service: 'Big Data Analytics API Server',
+    database: 'Mock Mode (MongoDB not connected)'
+  });
+});
+
+// Mock analytics endpoints
+app.get('/api/analytics/realtime', (req, res) => {
+  const period = req.query.period || '30d';
+  res.json({
+    success: true,
+    analytics: {
+      ...mockAnalytics,
+      period,
+      lastUpdated: new Date().toISOString()
+    }
+  });
+});
+
+app.get('/api/analytics/notifications', (req, res) => {
+  const limit = parseInt(req.query.limit) || 20;
+  res.json({
+    success: true,
+    notifications: mockNotifications.slice(0, limit)
+  });
+});
+
+app.post('/api/analytics/hadoop', (req, res) => {
+  const { analysisType, parameters } = req.body;
+  
+  const job = {
+    jobId: `job_${Date.now()}_${Math.random().toString(36).substr(2, 8)}`,
+    analysisType,
+    parameters,
+    status: 'RUNNING',
+    progress: 0,
+    startTime: new Date().toISOString(),
+    endTime: null
+  };
+
+  res.json({
+    success: true,
+    job
+  });
+});
+
+app.get('/api/analytics/hadoop/:jobId', (req, res) => {
+  const { jobId } = req.params;
+  
+  res.json({
+    success: true,
+    status: {
+      jobId,
+      status: 'COMPLETED',
+      progress: 100,
+      startTime: new Date(Date.now() - 5 * 60 * 1000).toISOString(),
+      endTime: new Date().toISOString(),
+      results: {
+        totalSales: 125000,
+        topProducts: mockAnalytics.topProducts,
+        categoryPerformance: mockAnalytics.categoryPerformance
+      }
+    }
+  });
+});
+
+app.get('/api/analytics/hadoop/:jobId/results', (req, res) => {
+  const { jobId } = req.params;
+  
+  res.json({
+    success: true,
+    results: {
+      totalSales: 125000,
+      topProducts: mockAnalytics.topProducts,
+      categoryPerformance: mockAnalytics.categoryPerformance,
+      insights: [
+        'Electronics category shows 15% growth',
+        'iPhone 15 Pro is the top-selling product',
+        'Average order value increased by 8%'
+      ]
+    }
+  });
+});
+
+// Root endpoint
+app.get('/', (req, res) => {
+  res.json({
+    message: 'E-commerce Backend API (Mock Mode)',
+    version: '1.0.0',
+    status: 'Running without MongoDB',
+    endpoints: {
+      health: '/health',
+      analytics: '/api/analytics/realtime',
+      notifications: '/api/analytics/notifications',
+      hadoop: '/api/analytics/hadoop'
+    }
+  });
+});
+
+// Error handling middleware
+app.use((err, req, res, next) => {
+  console.error(err.stack);
+  res.status(err.status || 500).json({
+    error: 'Something went wrong!',
+    message: process.env.NODE_ENV === 'development' ? err.message : 'Internal server error'
+  });
+});
+
+// 404 handler
+app.use('*', (req, res) => {
+  res.status(404).json({
+    error: 'Route not found',
+    path: req.originalUrl
+  });
+});
+
+app.listen(PORT, () => {
+  console.log(`🚀 Big Data Analytics Server running on port ${PORT}`);
+  console.log(`📊 Environment: ${process.env.NODE_ENV || 'development'}`);
+  console.log(`🔗 API Base URL: http://localhost:${PORT}/api`);
+  console.log(`🎯 Frontend URL: ${process.env.FRONTEND_URL || 'http://localhost:3000'}`);
+  console.log(`💡 Running in MOCK MODE - MongoDB not required`);
+  console.log(`\n📋 Available endpoints:`);
+  console.log(`   GET  /health - Server health check`);
+  console.log(`   GET  /api/analytics/realtime - Real-time analytics`);
+  console.log(`   GET  /api/analytics/notifications - Analytics notifications`);
+  console.log(`   POST /api/analytics/hadoop - Trigger Hadoop analysis`);
+  console.log(`   GET  /api/analytics/hadoop/:jobId - Get job status`);
+  console.log(`   GET  /api/analytics/hadoop/:jobId/results - Get job results`);
+});
+

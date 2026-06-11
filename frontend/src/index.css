@@ -1,0 +1,239 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Tailwind Components */
+@layer components {
+  /* Ecommerce Components */
+  .btn-ecommerce-primary {
+    @apply bg-gradient-to-r from-ecommerce-primary to-ecommerce-accent text-white font-semibold px-6 py-3 rounded-lg shadow-lg hover:shadow-glow-green transition-all duration-300 hover:scale-105;
+  }
+  
+  .btn-ecommerce-secondary {
+    @apply bg-white text-ecommerce-primary border-2 border-ecommerce-primary font-semibold px-6 py-3 rounded-lg hover:bg-ecommerce-primary hover:text-white transition-all duration-300;
+  }
+  
+  .card-ecommerce {
+    @apply bg-white rounded-2xl shadow-soft hover:shadow-medium transition-all duration-300 hover:-translate-y-1 border border-slate-200;
+  }
+  
+  .gradient-ecommerce {
+    @apply bg-gradient-to-br from-ecommerce-primary via-ecommerce-accent to-ecommerce-secondary;
+  }
+  
+  /* Admin Components */
+  .btn-admin-primary {
+    @apply bg-gradient-to-r from-admin-primary to-admin-secondary text-white font-semibold px-6 py-3 rounded-lg shadow-lg hover:shadow-glow-blue transition-all duration-300 hover:scale-105;
+  }
+  
+  .btn-admin-secondary {
+    @apply bg-white text-admin-primary border-2 border-admin-primary font-semibold px-6 py-3 rounded-lg hover:bg-admin-primary hover:text-white transition-all duration-300;
+  }
+  
+  .card-admin {
+    @apply bg-white rounded-xl shadow-soft hover:shadow-medium transition-all duration-300 border border-slate-200;
+  }
+  
+  .gradient-admin {
+    @apply bg-gradient-to-br from-admin-primary via-admin-accent to-admin-secondary;
+  }
+  
+  /* Seller Components */
+  .btn-seller-primary {
+    @apply bg-gradient-to-r from-seller-primary to-seller-secondary text-white font-semibold px-6 py-3 rounded-lg shadow-lg hover:shadow-glow-purple transition-all duration-300 hover:scale-105;
+  }
+  
+  .btn-seller-secondary {
+    @apply bg-white text-seller-primary border-2 border-seller-primary font-semibold px-6 py-3 rounded-lg hover:bg-seller-primary hover:text-white transition-all duration-300;
+  }
+  
+  .card-seller {
+    @apply bg-white rounded-xl shadow-soft hover:shadow-medium transition-all duration-300 border border-slate-200;
+  }
+  
+  .gradient-seller {
+    @apply bg-gradient-to-br from-seller-primary via-seller-accent to-seller-secondary;
+  }
+  
+  /* Common Components */
+  .heading-primary {
+    @apply text-4xl md:text-5xl font-extrabold text-slate-900 leading-tight;
+  }
+  
+  .heading-secondary {
+    @apply text-3xl md:text-4xl font-bold text-slate-900 leading-tight;
+  }
+  
+  .heading-tertiary {
+    @apply text-2xl md:text-3xl font-bold text-slate-800 leading-snug;
+  }
+  
+  .text-body {
+    @apply text-base text-slate-700 leading-relaxed;
+  }
+  
+  .text-muted {
+    @apply text-sm text-slate-500;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 rounded-lg border-2 border-slate-200 focus:border-admin-primary focus:ring-2 focus:ring-admin-primary/20 transition-all duration-200 outline-none;
+  }
+  
+  .badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold;
+  }
+  
+  .badge-success {
+    @apply badge bg-green-100 text-green-800;
+  }
+  
+  .badge-warning {
+    @apply badge bg-yellow-100 text-yellow-800;
+  }
+  
+  .badge-error {
+    @apply badge bg-red-100 text-red-800;
+  }
+  
+  .badge-info {
+    @apply badge bg-blue-100 text-blue-800;
+  }
+  
+  /* Glass morphism */
+  .glass {
+    @apply bg-white/10 backdrop-blur-md border border-white/20;
+  }
+  
+  .glass-strong {
+    @apply bg-white/20 backdrop-blur-lg border border-white/30;
+  }
+  
+  /* Metric Cards */
+  .metric-card {
+    @apply card-admin p-6 relative overflow-hidden;
+  }
+  
+  .metric-title {
+    @apply text-sm font-semibold text-slate-500 uppercase tracking-wide mb-2;
+  }
+  
+  .metric-value {
+    @apply text-4xl font-extrabold text-slate-900 mb-2;
+  }
+  
+  .metric-change {
+    @apply text-sm font-semibold flex items-center gap-1;
+  }
+  
+  /* Table styles */
+  .table-container {
+    @apply card-admin overflow-hidden;
+  }
+  
+  .table-header {
+    @apply bg-slate-50 border-b-2 border-slate-200;
+  }
+  
+  .table-header-cell {
+    @apply px-6 py-4 text-left text-xs font-bold text-slate-900 uppercase tracking-wider;
+  }
+  
+  .table-row {
+    @apply border-b border-slate-200 hover:bg-slate-50 transition-colors duration-150;
+  }
+  
+  .table-cell {
+    @apply px-6 py-4 text-sm text-slate-700 font-medium;
+  }
+}
+
+/* Custom utilities */
+@layer utilities {
+  .text-gradient-ecommerce {
+    @apply bg-gradient-to-r from-ecommerce-primary to-ecommerce-accent bg-clip-text text-transparent;
+  }
+  
+  .text-gradient-admin {
+    @apply bg-gradient-to-r from-admin-primary to-admin-secondary bg-clip-text text-transparent;
+  }
+  
+  .text-gradient-seller {
+    @apply bg-gradient-to-r from-seller-primary to-seller-secondary bg-clip-text text-transparent;
+  }
+  
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-in;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.5s ease-out;
+  }
+}
+
+/* Base styles */
+body {
+  @apply font-sans antialiased;
+}
+
+* {
+  @apply box-border;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  @apply w-2 h-2;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-slate-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded-full hover:bg-slate-400;
+}
+
+/* Toast Notifications - Make them highly visible */
+.Toastify__toast {
+  background: white !important;
+  color: #0f172a !important;
+  border-radius: 12px !important;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15) !important;
+  border: 1px solid #e2e8f0 !important;
+  font-weight: 600 !important;
+  font-size: 0.95rem !important;
+}
+
+.Toastify__toast--success {
+  border-left: 4px solid #10b981 !important;
+}
+
+.Toastify__toast--error {
+  border-left: 4px solid #ef4444 !important;
+}
+
+.Toastify__toast--info {
+  border-left: 4px solid #3b82f6 !important;
+}
+
+.Toastify__toast--warning {
+  border-left: 4px solid #f59e0b !important;
+}
+
+.Toastify__toast-body {
+  color: #0f172a !important;
+  font-weight: 600 !important;
+}
+
+.Toastify__progress-bar {
+  background: linear-gradient(90deg, #2563eb 0%, #0891b2 100%) !important;
+}
+
+.Toastify__close-button {
+  color: #64748b !important;
+  opacity: 0.7 !important;
+}
+
+.Toastify__close-button:hover {
+  opacity: 1 !important;
+}

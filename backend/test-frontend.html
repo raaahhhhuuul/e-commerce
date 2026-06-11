@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #1a1a1a;
+            color: white;
+        }
+        .container {
+            background: #2a2a2a;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 10px 0;
+        }
+        .metric {
+            display: inline-block;
+            background: #3a3a3a;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 8px;
+            text-align: center;
+            min-width: 150px;
+        }
+        .metric h3 {
+            margin: 0 0 10px 0;
+            color: #4CAF50;
+        }
+        .metric .value {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ffffff;
+        }
+        .notification {
+            background: #4CAF50;
+            color: white;
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 5px;
+        }
+        .error {
+            background: #f44336;
+            color: white;
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 5px;
+        }
+        button {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <h1>🚀 E-commerce Analytics Test</h1>
+    
+    <div class="container">
+        <h2>📊 Real-time Analytics</h2>
+        <div id="analytics">
+            <div class="metric">
+                <h3>Total Revenue</h3>
+                <div class="value" id="revenue">Loading...</div>
+            </div>
+            <div class="metric">
+                <h3>Total Orders</h3>
+                <div class="value" id="orders">Loading...</div>
+            </div>
+            <div class="metric">
+                <h3>Total Customers</h3>
+                <div class="value" id="customers">Loading...</div>
+            </div>
+            <div class="metric">
+                <h3>Avg Order Value</h3>
+                <div class="value" id="aov">Loading...</div>
+            </div>
+        </div>
+        <button onclick="fetchAnalytics()">🔄 Refresh Analytics</button>
+    </div>
+
+    <div class="container">
+        <h2>🔔 Notifications</h2>
+        <div id="notifications">
+            <div>Loading notifications...</div>
+        </div>
+        <button onclick="fetchNotifications()">🔄 Refresh Notifications</button>
+    </div>
+
+    <div class="container">
+        <h2>🧪 Test Actions</h2>
+        <button onclick="testHadoopAnalysis()">🚀 Test Hadoop Analysis</button>
+        <button onclick="testOrderCreation()">📦 Test Order Creation</button>
+        <div id="testResults"></div>
+    </div>
+
+    <script>
+        const API_BASE = 'http://localhost:5000/api';
+        
+        async function fetchAnalytics() {
+            try {
+                const response = await fetch(`${API_BASE}/analytics/realtime`);
+                const data = await response.json();
+                
+                if (data.success) {
+                    const analytics = data.analytics;
+                    document.getElementById('revenue').textContent = `$${analytics.totalRevenue.toLocaleString()}`;
+                    document.getElementById('orders').textContent = analytics.totalOrders.toLocaleString();
+                    document.getElementById('customers').textContent = analytics.totalCustomers.toLocaleString();
+                    document.getElementById('aov').textContent = `$${analytics.averageOrderValue.toFixed(2)}`;
+                    
+                    showMessage('✅ Analytics data loaded successfully!', 'success');
+                } else {
+                    showMessage('❌ Failed to load analytics data', 'error');
+                }
+            } catch (error) {
+                showMessage(`❌ Error fetching analytics: ${error.message}`, 'error');
+            }
+        }
+
+        async function fetchNotifications() {
+            try {
+                const response = await fetch(`${API_BASE}/analytics/notifications`);
+                const data = await response.json();
+                
+                if (data.success) {
+                    const notifications = data.notifications;
+                    const container = document.getElementById('notifications');
+                    container.innerHTML = '';
+                    
+                    notifications.forEach(notification => {
+                        const div = document.createElement('div');
+                        div.className = 'notification';
+                        div.innerHTML = `
+                            <strong>${notification.type.toUpperCase()}</strong><br>
+                            ${notification.message}<br>
+                            <small>${new Date(notification.timestamp).toLocaleString()}</small>
+                        `;
+                        container.appendChild(div);
+                    });
+                    
+                    showMessage('✅ Notifications loaded successfully!', 'success');
+                } else {
+                    showMessage('❌ Failed to load notifications', 'error');
+                }
+            } catch (error) {
+                showMessage(`❌ Error fetching notifications: ${error.message}`, 'error');
+            }
+        }
+
+        async function testHadoopAnalysis() {
+            try {
+                const response = await fetch(`${API_BASE}/analytics/hadoop`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        analysisType: 'sales-trends',
+                        parameters: { period: '30d' }
+                    })
+                });
+                const data = await response.json();
+                
+                if (data.success) {
+                    showMessage(`✅ Hadoop analysis started! Job ID: ${data.job.jobId}`, 'success');
+                } else {
+                    showMessage('❌ Failed to start Hadoop analysis', 'error');
+                }
+            } catch (error) {
+                showMessage(`❌ Error starting Hadoop analysis: ${error.message}`, 'error');
+            }
+        }
+
+        async function testOrderCreation() {
+            try {
+                const response = await fetch(`${API_BASE}/orders`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        items: [
+                            { product: 'product_1', quantity: 2, price: 299.99 }
+                        ],
+                        paymentMethod: 'credit_card',
+                        shippingAddress: {
+                            name: 'Test User',
+                            street: '123 Test St',
+                            city: 'Test City',
+                            state: 'Test State',
+                            zipCode: '12345',
+                            country: 'Test Country'
+                        }
+                    })
+                });
+                const data = await response.json();
+                
+                if (data.success) {
+                    showMessage(`✅ Order created! Order Number: ${data.order.orderNumber}`, 'success');
+                    // Refresh analytics after order creation
+                    setTimeout(fetchAnalytics, 1000);
+                } else {
+                    showMessage('❌ Failed to create order', 'error');
+                }
+            } catch (error) {
+                showMessage(`❌ Error creating order: ${error.message}`, 'error');
+            }
+        }
+
+        function showMessage(message, type) {
+            const results = document.getElementById('testResults');
+            const div = document.createElement('div');
+            div.className = type === 'success' ? 'notification' : 'error';
+            div.textContent = message;
+            results.appendChild(div);
+            
+            // Auto-remove after 5 seconds
+            setTimeout(() => {
+                if (div.parentNode) {
+                    div.parentNode.removeChild(div);
+                }
+            }, 5000);
+        }
+
+        // Load data on page load
+        window.onload = function() {
+            fetchAnalytics();
+            fetchNotifications();
+        };
+    </script>
+</body>
+</html>
+

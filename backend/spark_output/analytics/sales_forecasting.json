@@ -1,0 +1,3764 @@
+{
+  "generated_at": "2025-10-13T23:59:44.629974",
+  "forecast_period": "30 days",
+  "product_forecasts": [
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Food",
+      "forecast_date": "2025-10-14",
+      "predicted_quantity": 31.37067597832969,
+      "predicted_revenue": 21884.571501304086
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Toys",
+      "forecast_date": "2025-10-15",
+      "predicted_quantity": 37.16008804497393,
+      "predicted_revenue": 23897.49860297129
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Fashion",
+      "forecast_date": "2025-10-16",
+      "predicted_quantity": 25.95550874928868,
+      "predicted_revenue": 21409.063585383097
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-17",
+      "predicted_quantity": 20.312095337573936,
+      "predicted_revenue": 23923.949428104253
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Toys",
+      "forecast_date": "2025-10-18",
+      "predicted_quantity": 18.794272894741635,
+      "predicted_revenue": 18618.023107741185
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Automotive",
+      "forecast_date": "2025-10-19",
+      "predicted_quantity": 49.335094681352324,
+      "predicted_revenue": 6482.972635968574
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Fashion",
+      "forecast_date": "2025-10-20",
+      "predicted_quantity": 31.9960063726071,
+      "predicted_revenue": 22834.828129168218
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Automotive",
+      "forecast_date": "2025-10-21",
+      "predicted_quantity": 42.98474441753483,
+      "predicted_revenue": 15668.1712588524
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-22",
+      "predicted_quantity": 40.202913011106375,
+      "predicted_revenue": 19360.463910714425
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Food",
+      "forecast_date": "2025-10-23",
+      "predicted_quantity": 19.55348547264746,
+      "predicted_revenue": 9924.505025317676
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Beauty",
+      "forecast_date": "2025-10-24",
+      "predicted_quantity": 46.459246493329275,
+      "predicted_revenue": 23694.300938853237
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Books",
+      "forecast_date": "2025-10-25",
+      "predicted_quantity": 14.383939675186102,
+      "predicted_revenue": 15035.075512376903
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Beauty",
+      "forecast_date": "2025-10-26",
+      "predicted_quantity": 24.145059163286888,
+      "predicted_revenue": 12290.03171484081
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Fashion",
+      "forecast_date": "2025-10-27",
+      "predicted_quantity": 24.464142741910994,
+      "predicted_revenue": 15911.143891890302
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Fashion",
+      "forecast_date": "2025-10-28",
+      "predicted_quantity": 48.51748175491891,
+      "predicted_revenue": 23825.83303396968
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Food",
+      "forecast_date": "2025-10-29",
+      "predicted_quantity": 17.123578749235662,
+      "predicted_revenue": 22050.926060036112
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-30",
+      "predicted_quantity": 24.39879881729864,
+      "predicted_revenue": 20170.078803585537
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Electronics",
+      "forecast_date": "2025-10-31",
+      "predicted_quantity": 42.61779666164693,
+      "predicted_revenue": 14986.040364610097
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Toys",
+      "forecast_date": "2025-11-01",
+      "predicted_quantity": 31.411193767857707,
+      "predicted_revenue": 20184.12439728213
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Electronics",
+      "forecast_date": "2025-11-02",
+      "predicted_quantity": 47.48878023652312,
+      "predicted_revenue": 13626.783009781488
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Automotive",
+      "forecast_date": "2025-11-03",
+      "predicted_quantity": 22.10468723134206,
+      "predicted_revenue": 23114.21956224266
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Electronics",
+      "forecast_date": "2025-11-04",
+      "predicted_quantity": 17.819453754978642,
+      "predicted_revenue": 22671.87696758745
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Electronics",
+      "forecast_date": "2025-11-05",
+      "predicted_quantity": 20.057851795275248,
+      "predicted_revenue": 18009.805698906195
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Electronics",
+      "forecast_date": "2025-11-06",
+      "predicted_quantity": 32.79844144024971,
+      "predicted_revenue": 22041.995541534186
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Toys",
+      "forecast_date": "2025-11-07",
+      "predicted_quantity": 44.270165620538656,
+      "predicted_revenue": 5502.867090454044
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-08",
+      "predicted_quantity": 42.53676736590212,
+      "predicted_revenue": 8983.890035669168
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Books",
+      "forecast_date": "2025-11-09",
+      "predicted_quantity": 10.793473059552966,
+      "predicted_revenue": 14930.75951736628
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Beauty",
+      "forecast_date": "2025-11-10",
+      "predicted_quantity": 32.74267233422769,
+      "predicted_revenue": 18453.154746334563
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-11",
+      "predicted_quantity": 34.4597011709052,
+      "predicted_revenue": 12847.97029885868
+    },
+    {
+      "product_id": 1,
+      "product_name": "Product 1",
+      "category": "Electronics",
+      "forecast_date": "2025-11-12",
+      "predicted_quantity": 44.68685312675668,
+      "predicted_revenue": 12836.561107146481
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Books",
+      "forecast_date": "2025-10-14",
+      "predicted_quantity": 18.499824996247412,
+      "predicted_revenue": 5291.19262947217
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Sports",
+      "forecast_date": "2025-10-15",
+      "predicted_quantity": 12.863016288158203,
+      "predicted_revenue": 19264.5631687212
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Beauty",
+      "forecast_date": "2025-10-16",
+      "predicted_quantity": 11.5354076528725,
+      "predicted_revenue": 14766.831253851085
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-17",
+      "predicted_quantity": 30.62458504668669,
+      "predicted_revenue": 9429.034504096839
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Beauty",
+      "forecast_date": "2025-10-18",
+      "predicted_quantity": 20.956874164204848,
+      "predicted_revenue": 9651.204216926135
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-19",
+      "predicted_quantity": 18.00308012144525,
+      "predicted_revenue": 5887.6093351019845
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Books",
+      "forecast_date": "2025-10-20",
+      "predicted_quantity": 26.983770419340615,
+      "predicted_revenue": 9511.969563640105
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-21",
+      "predicted_quantity": 45.14649744059562,
+      "predicted_revenue": 11350.401014741466
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-22",
+      "predicted_quantity": 20.160013063183087,
+      "predicted_revenue": 5390.198054582817
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Food",
+      "forecast_date": "2025-10-23",
+      "predicted_quantity": 19.981912102375045,
+      "predicted_revenue": 9524.326091908337
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Automotive",
+      "forecast_date": "2025-10-24",
+      "predicted_quantity": 20.162201195939847,
+      "predicted_revenue": 16067.201693651192
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Beauty",
+      "forecast_date": "2025-10-25",
+      "predicted_quantity": 44.03223214317951,
+      "predicted_revenue": 16108.156612973644
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Food",
+      "forecast_date": "2025-10-26",
+      "predicted_quantity": 34.05054320351701,
+      "predicted_revenue": 13297.109556112891
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Electronics",
+      "forecast_date": "2025-10-27",
+      "predicted_quantity": 29.20981314513559,
+      "predicted_revenue": 12699.359586423292
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Automotive",
+      "forecast_date": "2025-10-28",
+      "predicted_quantity": 12.84466454010353,
+      "predicted_revenue": 20729.757312940485
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Books",
+      "forecast_date": "2025-10-29",
+      "predicted_quantity": 44.79630026466737,
+      "predicted_revenue": 22037.792516342528
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Food",
+      "forecast_date": "2025-10-30",
+      "predicted_quantity": 42.466440316414584,
+      "predicted_revenue": 5356.547668222928
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-31",
+      "predicted_quantity": 31.868495792605017,
+      "predicted_revenue": 16133.621944165838
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Sports",
+      "forecast_date": "2025-11-01",
+      "predicted_quantity": 21.480827600272715,
+      "predicted_revenue": 9437.030008007925
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Electronics",
+      "forecast_date": "2025-11-02",
+      "predicted_quantity": 29.674329649195048,
+      "predicted_revenue": 17152.11441714791
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Beauty",
+      "forecast_date": "2025-11-03",
+      "predicted_quantity": 17.012790828285492,
+      "predicted_revenue": 7366.917839017724
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Toys",
+      "forecast_date": "2025-11-04",
+      "predicted_quantity": 30.272729661196426,
+      "predicted_revenue": 24295.488983938292
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Fashion",
+      "forecast_date": "2025-11-05",
+      "predicted_quantity": 10.070590981382,
+      "predicted_revenue": 7893.610306782972
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Books",
+      "forecast_date": "2025-11-06",
+      "predicted_quantity": 29.350446628467395,
+      "predicted_revenue": 18785.991323086855
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Sports",
+      "forecast_date": "2025-11-07",
+      "predicted_quantity": 15.147502004195875,
+      "predicted_revenue": 15345.285257320687
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Books",
+      "forecast_date": "2025-11-08",
+      "predicted_quantity": 26.97713727155799,
+      "predicted_revenue": 21166.13816677773
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Books",
+      "forecast_date": "2025-11-09",
+      "predicted_quantity": 26.554112143686716,
+      "predicted_revenue": 23161.92971661483
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-10",
+      "predicted_quantity": 37.92309210716893,
+      "predicted_revenue": 7057.5477028053
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Fashion",
+      "forecast_date": "2025-11-11",
+      "predicted_quantity": 25.059591823049793,
+      "predicted_revenue": 6817.367709398701
+    },
+    {
+      "product_id": 2,
+      "product_name": "Product 2",
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-12",
+      "predicted_quantity": 30.127971458320303,
+      "predicted_revenue": 17736.732752839194
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Sports",
+      "forecast_date": "2025-10-14",
+      "predicted_quantity": 49.443436035857125,
+      "predicted_revenue": 9130.095305197628
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Books",
+      "forecast_date": "2025-10-15",
+      "predicted_quantity": 23.867404401834303,
+      "predicted_revenue": 23924.624429957417
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Electronics",
+      "forecast_date": "2025-10-16",
+      "predicted_quantity": 35.130047799178,
+      "predicted_revenue": 11467.436735281797
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Beauty",
+      "forecast_date": "2025-10-17",
+      "predicted_quantity": 30.740269992902718,
+      "predicted_revenue": 23771.724142824736
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Books",
+      "forecast_date": "2025-10-18",
+      "predicted_quantity": 26.591208904420974,
+      "predicted_revenue": 11979.777784421864
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Beauty",
+      "forecast_date": "2025-10-19",
+      "predicted_quantity": 31.097931578302784,
+      "predicted_revenue": 23825.296120976887
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Toys",
+      "forecast_date": "2025-10-20",
+      "predicted_quantity": 22.998448009823132,
+      "predicted_revenue": 23426.9076234483
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Food",
+      "forecast_date": "2025-10-21",
+      "predicted_quantity": 34.279238088779096,
+      "predicted_revenue": 20514.052314055953
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Sports",
+      "forecast_date": "2025-10-22",
+      "predicted_quantity": 49.21682433462064,
+      "predicted_revenue": 16284.55691796433
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Books",
+      "forecast_date": "2025-10-23",
+      "predicted_quantity": 39.12807638426355,
+      "predicted_revenue": 18386.97755398194
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Toys",
+      "forecast_date": "2025-10-24",
+      "predicted_quantity": 10.579161792537475,
+      "predicted_revenue": 15110.399835093773
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Automotive",
+      "forecast_date": "2025-10-25",
+      "predicted_quantity": 11.130077723757665,
+      "predicted_revenue": 20233.77211142327
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Electronics",
+      "forecast_date": "2025-10-26",
+      "predicted_quantity": 31.198922184902923,
+      "predicted_revenue": 13711.570666653488
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Electronics",
+      "forecast_date": "2025-10-27",
+      "predicted_quantity": 42.807010549311855,
+      "predicted_revenue": 13293.837802200207
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Toys",
+      "forecast_date": "2025-10-28",
+      "predicted_quantity": 26.08257973903239,
+      "predicted_revenue": 18408.153744645548
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-29",
+      "predicted_quantity": 29.333211146770346,
+      "predicted_revenue": 12897.912891146934
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Fashion",
+      "forecast_date": "2025-10-30",
+      "predicted_quantity": 49.53835414103176,
+      "predicted_revenue": 10920.10339885013
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Automotive",
+      "forecast_date": "2025-10-31",
+      "predicted_quantity": 48.67929986773753,
+      "predicted_revenue": 20119.42677105565
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Food",
+      "forecast_date": "2025-11-01",
+      "predicted_quantity": 35.55698148167638,
+      "predicted_revenue": 5166.626254213398
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-02",
+      "predicted_quantity": 16.559816639212578,
+      "predicted_revenue": 11956.573241479622
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Toys",
+      "forecast_date": "2025-11-03",
+      "predicted_quantity": 20.653400946389482,
+      "predicted_revenue": 16897.256066357855
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Electronics",
+      "forecast_date": "2025-11-04",
+      "predicted_quantity": 23.58633154110981,
+      "predicted_revenue": 9118.726038504516
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Food",
+      "forecast_date": "2025-11-05",
+      "predicted_quantity": 35.989179939321545,
+      "predicted_revenue": 21932.142434034056
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-06",
+      "predicted_quantity": 39.84937119402921,
+      "predicted_revenue": 17750.0496004386
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Food",
+      "forecast_date": "2025-11-07",
+      "predicted_quantity": 43.68707030763418,
+      "predicted_revenue": 22799.416420756832
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Fashion",
+      "forecast_date": "2025-11-08",
+      "predicted_quantity": 21.573311362591806,
+      "predicted_revenue": 23042.357310872605
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Beauty",
+      "forecast_date": "2025-11-09",
+      "predicted_quantity": 35.03684607981501,
+      "predicted_revenue": 10386.296731999904
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Fashion",
+      "forecast_date": "2025-11-10",
+      "predicted_quantity": 37.57535162728645,
+      "predicted_revenue": 24602.939141095165
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Fashion",
+      "forecast_date": "2025-11-11",
+      "predicted_quantity": 35.1819234357678,
+      "predicted_revenue": 7239.698754734385
+    },
+    {
+      "product_id": 3,
+      "product_name": "Product 3",
+      "category": "Books",
+      "forecast_date": "2025-11-12",
+      "predicted_quantity": 43.18528785496535,
+      "predicted_revenue": 18785.79852552063
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Beauty",
+      "forecast_date": "2025-10-14",
+      "predicted_quantity": 26.546034862595597,
+      "predicted_revenue": 6192.615220599738
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Toys",
+      "forecast_date": "2025-10-15",
+      "predicted_quantity": 35.24044126377523,
+      "predicted_revenue": 5447.854179458729
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-16",
+      "predicted_quantity": 32.279999629440915,
+      "predicted_revenue": 20261.91775899285
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Beauty",
+      "forecast_date": "2025-10-17",
+      "predicted_quantity": 28.512932946155907,
+      "predicted_revenue": 15930.335337103214
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Fashion",
+      "forecast_date": "2025-10-18",
+      "predicted_quantity": 34.90756574997013,
+      "predicted_revenue": 21551.887387675983
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Electronics",
+      "forecast_date": "2025-10-19",
+      "predicted_quantity": 37.47482705572453,
+      "predicted_revenue": 19771.4112173229
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Electronics",
+      "forecast_date": "2025-10-20",
+      "predicted_quantity": 48.34352729779147,
+      "predicted_revenue": 20010.779034045354
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Fashion",
+      "forecast_date": "2025-10-21",
+      "predicted_quantity": 11.398821474898625,
+      "predicted_revenue": 20860.183331719265
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Sports",
+      "forecast_date": "2025-10-22",
+      "predicted_quantity": 38.23160903001374,
+      "predicted_revenue": 14121.094146294588
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Fashion",
+      "forecast_date": "2025-10-23",
+      "predicted_quantity": 43.947880256447,
+      "predicted_revenue": 20112.833475239513
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Electronics",
+      "forecast_date": "2025-10-24",
+      "predicted_quantity": 25.75815417625668,
+      "predicted_revenue": 24611.568995752597
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Toys",
+      "forecast_date": "2025-10-25",
+      "predicted_quantity": 20.376543842105384,
+      "predicted_revenue": 22271.096666240832
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Automotive",
+      "forecast_date": "2025-10-26",
+      "predicted_quantity": 33.483273752108246,
+      "predicted_revenue": 15165.894631248791
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-27",
+      "predicted_quantity": 41.589150037154965,
+      "predicted_revenue": 15083.738409239584
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Beauty",
+      "forecast_date": "2025-10-28",
+      "predicted_quantity": 10.145355095459125,
+      "predicted_revenue": 11028.907305796918
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-29",
+      "predicted_quantity": 21.35149161020361,
+      "predicted_revenue": 5212.586314307881
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-30",
+      "predicted_quantity": 35.49338538058627,
+      "predicted_revenue": 20975.85175384256
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Automotive",
+      "forecast_date": "2025-10-31",
+      "predicted_quantity": 34.8144316840645,
+      "predicted_revenue": 5408.323154557719
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Beauty",
+      "forecast_date": "2025-11-01",
+      "predicted_quantity": 20.284312749559078,
+      "predicted_revenue": 12578.040790783438
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Electronics",
+      "forecast_date": "2025-11-02",
+      "predicted_quantity": 47.86640467527772,
+      "predicted_revenue": 18250.85404263021
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Beauty",
+      "forecast_date": "2025-11-03",
+      "predicted_quantity": 37.67232601544387,
+      "predicted_revenue": 20784.564645567854
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Beauty",
+      "forecast_date": "2025-11-04",
+      "predicted_quantity": 25.53534073886894,
+      "predicted_revenue": 24507.58480179433
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Food",
+      "forecast_date": "2025-11-05",
+      "predicted_quantity": 21.97703457790723,
+      "predicted_revenue": 9803.192795244107
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Food",
+      "forecast_date": "2025-11-06",
+      "predicted_quantity": 31.824135446679488,
+      "predicted_revenue": 21895.404590017257
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-07",
+      "predicted_quantity": 41.22969280253466,
+      "predicted_revenue": 15263.575186888738
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Beauty",
+      "forecast_date": "2025-11-08",
+      "predicted_quantity": 47.11892497106311,
+      "predicted_revenue": 15875.506177679143
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Sports",
+      "forecast_date": "2025-11-09",
+      "predicted_quantity": 23.43259215909249,
+      "predicted_revenue": 7112.800357736443
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Sports",
+      "forecast_date": "2025-11-10",
+      "predicted_quantity": 33.168181146518286,
+      "predicted_revenue": 8350.791232197555
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Electronics",
+      "forecast_date": "2025-11-11",
+      "predicted_quantity": 32.900964067293486,
+      "predicted_revenue": 23101.208197083688
+    },
+    {
+      "product_id": 4,
+      "product_name": "Product 4",
+      "category": "Electronics",
+      "forecast_date": "2025-11-12",
+      "predicted_quantity": 22.770790278259355,
+      "predicted_revenue": 18632.715701149697
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-14",
+      "predicted_quantity": 48.26935465676813,
+      "predicted_revenue": 10992.739344715934
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Electronics",
+      "forecast_date": "2025-10-15",
+      "predicted_quantity": 18.386572167967895,
+      "predicted_revenue": 16121.037648341358
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Food",
+      "forecast_date": "2025-10-16",
+      "predicted_quantity": 11.722545128678643,
+      "predicted_revenue": 6783.735803100359
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Food",
+      "forecast_date": "2025-10-17",
+      "predicted_quantity": 44.4146480270165,
+      "predicted_revenue": 12652.621991025308
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Sports",
+      "forecast_date": "2025-10-18",
+      "predicted_quantity": 19.41069350302876,
+      "predicted_revenue": 9063.296387984261
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Electronics",
+      "forecast_date": "2025-10-19",
+      "predicted_quantity": 35.19056290422925,
+      "predicted_revenue": 14284.437634257603
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Automotive",
+      "forecast_date": "2025-10-20",
+      "predicted_quantity": 41.54818417634523,
+      "predicted_revenue": 6280.490795929794
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Toys",
+      "forecast_date": "2025-10-21",
+      "predicted_quantity": 49.13886685466372,
+      "predicted_revenue": 20031.670592547533
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Books",
+      "forecast_date": "2025-10-22",
+      "predicted_quantity": 39.16444829045521,
+      "predicted_revenue": 19072.07519169456
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Electronics",
+      "forecast_date": "2025-10-23",
+      "predicted_quantity": 37.958711890635065,
+      "predicted_revenue": 7439.12570385695
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-24",
+      "predicted_quantity": 22.093570437360516,
+      "predicted_revenue": 16301.152790757536
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Sports",
+      "forecast_date": "2025-10-25",
+      "predicted_quantity": 12.855919929834108,
+      "predicted_revenue": 18067.263370868033
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Electronics",
+      "forecast_date": "2025-10-26",
+      "predicted_quantity": 30.75040069899316,
+      "predicted_revenue": 13794.668655738362
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Automotive",
+      "forecast_date": "2025-10-27",
+      "predicted_quantity": 12.683140934434668,
+      "predicted_revenue": 15843.28748072876
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Fashion",
+      "forecast_date": "2025-10-28",
+      "predicted_quantity": 45.89853015088151,
+      "predicted_revenue": 13723.896698644416
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Toys",
+      "forecast_date": "2025-10-29",
+      "predicted_quantity": 26.607711394456366,
+      "predicted_revenue": 14577.671131870022
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-30",
+      "predicted_quantity": 39.1385899252185,
+      "predicted_revenue": 14756.594254319703
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Food",
+      "forecast_date": "2025-10-31",
+      "predicted_quantity": 14.505256594822011,
+      "predicted_revenue": 11546.321077493674
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Electronics",
+      "forecast_date": "2025-11-01",
+      "predicted_quantity": 32.443342249837684,
+      "predicted_revenue": 13681.463245049594
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Automotive",
+      "forecast_date": "2025-11-02",
+      "predicted_quantity": 21.127477057559368,
+      "predicted_revenue": 24899.795901471552
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Books",
+      "forecast_date": "2025-11-03",
+      "predicted_quantity": 44.14230570919102,
+      "predicted_revenue": 21147.87071870811
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Sports",
+      "forecast_date": "2025-11-04",
+      "predicted_quantity": 24.93277478623461,
+      "predicted_revenue": 23729.490517834165
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Food",
+      "forecast_date": "2025-11-05",
+      "predicted_quantity": 17.341440276698673,
+      "predicted_revenue": 16135.45300230714
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Beauty",
+      "forecast_date": "2025-11-06",
+      "predicted_quantity": 38.47711878939984,
+      "predicted_revenue": 20825.66525939286
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Food",
+      "forecast_date": "2025-11-07",
+      "predicted_quantity": 19.118379416154674,
+      "predicted_revenue": 9695.665581736568
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Toys",
+      "forecast_date": "2025-11-08",
+      "predicted_quantity": 20.431181308869334,
+      "predicted_revenue": 17140.50513474994
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Electronics",
+      "forecast_date": "2025-11-09",
+      "predicted_quantity": 39.755060437594764,
+      "predicted_revenue": 6523.137090319006
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Automotive",
+      "forecast_date": "2025-11-10",
+      "predicted_quantity": 35.107787080170326,
+      "predicted_revenue": 18666.154995568657
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Books",
+      "forecast_date": "2025-11-11",
+      "predicted_quantity": 18.961905708358316,
+      "predicted_revenue": 19536.404164316624
+    },
+    {
+      "product_id": 5,
+      "product_name": "Product 5",
+      "category": "Books",
+      "forecast_date": "2025-11-12",
+      "predicted_quantity": 28.185104076425258,
+      "predicted_revenue": 19672.442985250418
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Electronics",
+      "forecast_date": "2025-10-14",
+      "predicted_quantity": 27.71986062295612,
+      "predicted_revenue": 22236.25107809454
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Automotive",
+      "forecast_date": "2025-10-15",
+      "predicted_quantity": 45.287502083850306,
+      "predicted_revenue": 15977.940804026824
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Beauty",
+      "forecast_date": "2025-10-16",
+      "predicted_quantity": 12.813052547118184,
+      "predicted_revenue": 7961.496633454181
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-17",
+      "predicted_quantity": 39.54160249745203,
+      "predicted_revenue": 24524.03758866272
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Fashion",
+      "forecast_date": "2025-10-18",
+      "predicted_quantity": 20.915996108930166,
+      "predicted_revenue": 8021.010189449622
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Automotive",
+      "forecast_date": "2025-10-19",
+      "predicted_quantity": 15.156455363800365,
+      "predicted_revenue": 11731.01315321483
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Books",
+      "forecast_date": "2025-10-20",
+      "predicted_quantity": 26.389969344395134,
+      "predicted_revenue": 16400.4104719885
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Toys",
+      "forecast_date": "2025-10-21",
+      "predicted_quantity": 21.31513437815248,
+      "predicted_revenue": 20793.696392928752
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Beauty",
+      "forecast_date": "2025-10-22",
+      "predicted_quantity": 19.177599493040077,
+      "predicted_revenue": 7688.147967815442
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Beauty",
+      "forecast_date": "2025-10-23",
+      "predicted_quantity": 32.07331207203708,
+      "predicted_revenue": 23571.28361053202
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Books",
+      "forecast_date": "2025-10-24",
+      "predicted_quantity": 24.862607113368867,
+      "predicted_revenue": 24512.897068248694
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Books",
+      "forecast_date": "2025-10-25",
+      "predicted_quantity": 44.033592382558666,
+      "predicted_revenue": 19618.985443993184
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Books",
+      "forecast_date": "2025-10-26",
+      "predicted_quantity": 48.18608224557477,
+      "predicted_revenue": 14166.005441885534
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Food",
+      "forecast_date": "2025-10-27",
+      "predicted_quantity": 27.363327448734978,
+      "predicted_revenue": 14625.954038942404
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Electronics",
+      "forecast_date": "2025-10-28",
+      "predicted_quantity": 35.9399320901756,
+      "predicted_revenue": 18775.92556089369
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-29",
+      "predicted_quantity": 25.521499866088245,
+      "predicted_revenue": 13387.338714895772
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Beauty",
+      "forecast_date": "2025-10-30",
+      "predicted_quantity": 23.92088045562893,
+      "predicted_revenue": 7744.001698773577
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Toys",
+      "forecast_date": "2025-10-31",
+      "predicted_quantity": 37.68148905193088,
+      "predicted_revenue": 8977.951720954936
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Beauty",
+      "forecast_date": "2025-11-01",
+      "predicted_quantity": 34.89363203786138,
+      "predicted_revenue": 13738.552133731884
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Books",
+      "forecast_date": "2025-11-02",
+      "predicted_quantity": 39.039610443922186,
+      "predicted_revenue": 18078.630601871464
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Books",
+      "forecast_date": "2025-11-03",
+      "predicted_quantity": 24.30153000793276,
+      "predicted_revenue": 24190.920976392954
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Fashion",
+      "forecast_date": "2025-11-04",
+      "predicted_quantity": 43.60884788729859,
+      "predicted_revenue": 22450.712749822254
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Food",
+      "forecast_date": "2025-11-05",
+      "predicted_quantity": 33.19790781297968,
+      "predicted_revenue": 8048.210686893577
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Automotive",
+      "forecast_date": "2025-11-06",
+      "predicted_quantity": 49.638854975877884,
+      "predicted_revenue": 19902.2248796584
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Automotive",
+      "forecast_date": "2025-11-07",
+      "predicted_quantity": 35.98931908957649,
+      "predicted_revenue": 20622.35005292367
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Books",
+      "forecast_date": "2025-11-08",
+      "predicted_quantity": 38.20839235664454,
+      "predicted_revenue": 21366.79153545425
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Automotive",
+      "forecast_date": "2025-11-09",
+      "predicted_quantity": 33.20543444856995,
+      "predicted_revenue": 15161.307262848783
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Electronics",
+      "forecast_date": "2025-11-10",
+      "predicted_quantity": 25.981287413485354,
+      "predicted_revenue": 21731.772214896573
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-11",
+      "predicted_quantity": 25.83630478363579,
+      "predicted_revenue": 13915.6296482843
+    },
+    {
+      "product_id": 6,
+      "product_name": "Product 6",
+      "category": "Food",
+      "forecast_date": "2025-11-12",
+      "predicted_quantity": 13.06531001644137,
+      "predicted_revenue": 22787.349723195253
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Electronics",
+      "forecast_date": "2025-10-14",
+      "predicted_quantity": 14.804140317873106,
+      "predicted_revenue": 11661.237751852557
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Food",
+      "forecast_date": "2025-10-15",
+      "predicted_quantity": 18.531710418320117,
+      "predicted_revenue": 12758.56735495695
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Food",
+      "forecast_date": "2025-10-16",
+      "predicted_quantity": 38.54077031746094,
+      "predicted_revenue": 13105.100239191732
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Books",
+      "forecast_date": "2025-10-17",
+      "predicted_quantity": 11.09006698410969,
+      "predicted_revenue": 17237.690456520304
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Books",
+      "forecast_date": "2025-10-18",
+      "predicted_quantity": 47.65792662268707,
+      "predicted_revenue": 22133.52064723032
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Books",
+      "forecast_date": "2025-10-19",
+      "predicted_quantity": 34.19561739586399,
+      "predicted_revenue": 17406.258000521477
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Fashion",
+      "forecast_date": "2025-10-20",
+      "predicted_quantity": 27.023131679822736,
+      "predicted_revenue": 14260.757575586813
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Books",
+      "forecast_date": "2025-10-21",
+      "predicted_quantity": 11.037094122334373,
+      "predicted_revenue": 9119.971989792497
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Books",
+      "forecast_date": "2025-10-22",
+      "predicted_quantity": 15.087485296624337,
+      "predicted_revenue": 8656.551317649204
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Sports",
+      "forecast_date": "2025-10-23",
+      "predicted_quantity": 28.53343068643282,
+      "predicted_revenue": 12466.021454847323
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Food",
+      "forecast_date": "2025-10-24",
+      "predicted_quantity": 24.38283654069448,
+      "predicted_revenue": 16951.23044969093
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Food",
+      "forecast_date": "2025-10-25",
+      "predicted_quantity": 46.6283899842892,
+      "predicted_revenue": 24595.744300947394
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Beauty",
+      "forecast_date": "2025-10-26",
+      "predicted_quantity": 27.214846157421782,
+      "predicted_revenue": 13705.69575307797
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Sports",
+      "forecast_date": "2025-10-27",
+      "predicted_quantity": 42.48599367565934,
+      "predicted_revenue": 9860.706051198982
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Electronics",
+      "forecast_date": "2025-10-28",
+      "predicted_quantity": 39.148765636315495,
+      "predicted_revenue": 24029.736172406745
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Fashion",
+      "forecast_date": "2025-10-29",
+      "predicted_quantity": 18.627292628372917,
+      "predicted_revenue": 10190.253670008795
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-30",
+      "predicted_quantity": 48.43496975438,
+      "predicted_revenue": 17791.949289381668
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Sports",
+      "forecast_date": "2025-10-31",
+      "predicted_quantity": 44.092267777895245,
+      "predicted_revenue": 21680.13152653198
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Automotive",
+      "forecast_date": "2025-11-01",
+      "predicted_quantity": 11.113025918835602,
+      "predicted_revenue": 22770.550444575074
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Fashion",
+      "forecast_date": "2025-11-02",
+      "predicted_quantity": 33.94322838380906,
+      "predicted_revenue": 6572.064742272348
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Food",
+      "forecast_date": "2025-11-03",
+      "predicted_quantity": 44.830646078867666,
+      "predicted_revenue": 23437.256779593186
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Beauty",
+      "forecast_date": "2025-11-04",
+      "predicted_quantity": 31.408437472210974,
+      "predicted_revenue": 15580.725034869873
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Books",
+      "forecast_date": "2025-11-05",
+      "predicted_quantity": 36.330388588641995,
+      "predicted_revenue": 17502.957160042155
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Food",
+      "forecast_date": "2025-11-06",
+      "predicted_quantity": 45.446748483853796,
+      "predicted_revenue": 10685.903959610478
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Sports",
+      "forecast_date": "2025-11-07",
+      "predicted_quantity": 10.38255590052171,
+      "predicted_revenue": 14249.969598928714
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Beauty",
+      "forecast_date": "2025-11-08",
+      "predicted_quantity": 24.64251967328071,
+      "predicted_revenue": 18467.285899701907
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Beauty",
+      "forecast_date": "2025-11-09",
+      "predicted_quantity": 48.0242682222717,
+      "predicted_revenue": 11667.952858419394
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Toys",
+      "forecast_date": "2025-11-10",
+      "predicted_quantity": 28.83480854328035,
+      "predicted_revenue": 13048.07625541832
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Toys",
+      "forecast_date": "2025-11-11",
+      "predicted_quantity": 32.527146301392165,
+      "predicted_revenue": 14644.659867183085
+    },
+    {
+      "product_id": 7,
+      "product_name": "Product 7",
+      "category": "Food",
+      "forecast_date": "2025-11-12",
+      "predicted_quantity": 19.169908915760562,
+      "predicted_revenue": 14558.470661900714
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Beauty",
+      "forecast_date": "2025-10-14",
+      "predicted_quantity": 17.570580282875095,
+      "predicted_revenue": 20694.878867221476
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-15",
+      "predicted_quantity": 42.5754497238323,
+      "predicted_revenue": 17488.372471367224
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Electronics",
+      "forecast_date": "2025-10-16",
+      "predicted_quantity": 39.21575355291082,
+      "predicted_revenue": 10758.327244901742
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Fashion",
+      "forecast_date": "2025-10-17",
+      "predicted_quantity": 27.53145102798994,
+      "predicted_revenue": 7296.718881021014
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Books",
+      "forecast_date": "2025-10-18",
+      "predicted_quantity": 28.79412425633465,
+      "predicted_revenue": 15150.598745803265
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Fashion",
+      "forecast_date": "2025-10-19",
+      "predicted_quantity": 48.41236454414918,
+      "predicted_revenue": 15800.278457545344
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-20",
+      "predicted_quantity": 31.30707670376416,
+      "predicted_revenue": 16555.078636141498
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Electronics",
+      "forecast_date": "2025-10-21",
+      "predicted_quantity": 24.440750951057723,
+      "predicted_revenue": 22795.50284973355
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Food",
+      "forecast_date": "2025-10-22",
+      "predicted_quantity": 19.13973688237502,
+      "predicted_revenue": 11774.511923461308
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Toys",
+      "forecast_date": "2025-10-23",
+      "predicted_quantity": 33.125060977960636,
+      "predicted_revenue": 22152.215727495794
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Books",
+      "forecast_date": "2025-10-24",
+      "predicted_quantity": 38.73326764366823,
+      "predicted_revenue": 7598.740970710418
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Automotive",
+      "forecast_date": "2025-10-25",
+      "predicted_quantity": 11.034891586258496,
+      "predicted_revenue": 7737.06975231692
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Books",
+      "forecast_date": "2025-10-26",
+      "predicted_quantity": 38.96462399943789,
+      "predicted_revenue": 5501.874798590072
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Food",
+      "forecast_date": "2025-10-27",
+      "predicted_quantity": 15.258380736231496,
+      "predicted_revenue": 24775.080847387788
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Toys",
+      "forecast_date": "2025-10-28",
+      "predicted_quantity": 30.627832122510178,
+      "predicted_revenue": 5446.403704820144
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Fashion",
+      "forecast_date": "2025-10-29",
+      "predicted_quantity": 25.02086167009109,
+      "predicted_revenue": 8334.463151190932
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-30",
+      "predicted_quantity": 41.53661820953654,
+      "predicted_revenue": 21830.13305587372
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Food",
+      "forecast_date": "2025-10-31",
+      "predicted_quantity": 44.519560450867615,
+      "predicted_revenue": 14857.291726976959
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Books",
+      "forecast_date": "2025-11-01",
+      "predicted_quantity": 29.07561397551072,
+      "predicted_revenue": 19776.791593119036
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Sports",
+      "forecast_date": "2025-11-02",
+      "predicted_quantity": 31.993000372760193,
+      "predicted_revenue": 9400.234059581951
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-03",
+      "predicted_quantity": 21.65814246115891,
+      "predicted_revenue": 22116.81133701547
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-04",
+      "predicted_quantity": 33.042726428169985,
+      "predicted_revenue": 18252.211896595865
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-05",
+      "predicted_quantity": 32.37326149788194,
+      "predicted_revenue": 8624.733174957231
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Books",
+      "forecast_date": "2025-11-06",
+      "predicted_quantity": 11.310360633788775,
+      "predicted_revenue": 18682.9422399947
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Sports",
+      "forecast_date": "2025-11-07",
+      "predicted_quantity": 19.216139547008897,
+      "predicted_revenue": 10197.492151931165
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Fashion",
+      "forecast_date": "2025-11-08",
+      "predicted_quantity": 46.200778954255945,
+      "predicted_revenue": 6794.770400818055
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Electronics",
+      "forecast_date": "2025-11-09",
+      "predicted_quantity": 39.26046330676398,
+      "predicted_revenue": 22163.48500975446
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Fashion",
+      "forecast_date": "2025-11-10",
+      "predicted_quantity": 49.186906205914525,
+      "predicted_revenue": 22643.121179360474
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Food",
+      "forecast_date": "2025-11-11",
+      "predicted_quantity": 14.567285626837073,
+      "predicted_revenue": 24789.440308236535
+    },
+    {
+      "product_id": 8,
+      "product_name": "Product 8",
+      "category": "Automotive",
+      "forecast_date": "2025-11-12",
+      "predicted_quantity": 25.556924170798613,
+      "predicted_revenue": 9243.089883297784
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Fashion",
+      "forecast_date": "2025-10-14",
+      "predicted_quantity": 30.45797852063044,
+      "predicted_revenue": 10375.978657761256
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Toys",
+      "forecast_date": "2025-10-15",
+      "predicted_quantity": 44.051031369733984,
+      "predicted_revenue": 7547.990201313235
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Fashion",
+      "forecast_date": "2025-10-16",
+      "predicted_quantity": 35.104161342968325,
+      "predicted_revenue": 14199.738318247757
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Beauty",
+      "forecast_date": "2025-10-17",
+      "predicted_quantity": 34.008102421858354,
+      "predicted_revenue": 7358.190562792801
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Fashion",
+      "forecast_date": "2025-10-18",
+      "predicted_quantity": 29.624658632307032,
+      "predicted_revenue": 19042.96465435915
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Books",
+      "forecast_date": "2025-10-19",
+      "predicted_quantity": 10.894486314570354,
+      "predicted_revenue": 23785.293691578034
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Books",
+      "forecast_date": "2025-10-20",
+      "predicted_quantity": 49.297709227213986,
+      "predicted_revenue": 22224.827824344677
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Sports",
+      "forecast_date": "2025-10-21",
+      "predicted_quantity": 16.827619081036282,
+      "predicted_revenue": 19379.66344900963
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-22",
+      "predicted_quantity": 28.682061654789145,
+      "predicted_revenue": 24284.860866436768
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Sports",
+      "forecast_date": "2025-10-23",
+      "predicted_quantity": 28.208869827313375,
+      "predicted_revenue": 6980.861157569003
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Beauty",
+      "forecast_date": "2025-10-24",
+      "predicted_quantity": 14.189691070487633,
+      "predicted_revenue": 6279.690562452062
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Beauty",
+      "forecast_date": "2025-10-25",
+      "predicted_quantity": 42.09313410093605,
+      "predicted_revenue": 21116.663895155714
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Beauty",
+      "forecast_date": "2025-10-26",
+      "predicted_quantity": 34.016846303992445,
+      "predicted_revenue": 6797.563029427738
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Beauty",
+      "forecast_date": "2025-10-27",
+      "predicted_quantity": 45.00403966831402,
+      "predicted_revenue": 21928.02721954978
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Sports",
+      "forecast_date": "2025-10-28",
+      "predicted_quantity": 32.04853779752038,
+      "predicted_revenue": 20774.515827304065
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Books",
+      "forecast_date": "2025-10-29",
+      "predicted_quantity": 26.088046428366862,
+      "predicted_revenue": 17093.308756047274
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Fashion",
+      "forecast_date": "2025-10-30",
+      "predicted_quantity": 41.05242097983417,
+      "predicted_revenue": 15692.861950344719
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Beauty",
+      "forecast_date": "2025-10-31",
+      "predicted_quantity": 20.41864720348,
+      "predicted_revenue": 24617.101081204313
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Automotive",
+      "forecast_date": "2025-11-01",
+      "predicted_quantity": 30.618100866214494,
+      "predicted_revenue": 20673.486141112477
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Automotive",
+      "forecast_date": "2025-11-02",
+      "predicted_quantity": 22.038298861626558,
+      "predicted_revenue": 15067.947819090603
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Toys",
+      "forecast_date": "2025-11-03",
+      "predicted_quantity": 27.881664634905313,
+      "predicted_revenue": 10929.215878350822
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Sports",
+      "forecast_date": "2025-11-04",
+      "predicted_quantity": 28.475275354227275,
+      "predicted_revenue": 10013.748791839582
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Toys",
+      "forecast_date": "2025-11-05",
+      "predicted_quantity": 34.75282600526954,
+      "predicted_revenue": 24534.962089543467
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Sports",
+      "forecast_date": "2025-11-06",
+      "predicted_quantity": 30.53233466572454,
+      "predicted_revenue": 16827.47111720797
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-07",
+      "predicted_quantity": 46.70331848688369,
+      "predicted_revenue": 21657.358792526473
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Beauty",
+      "forecast_date": "2025-11-08",
+      "predicted_quantity": 14.265702475594747,
+      "predicted_revenue": 16311.464152163038
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Fashion",
+      "forecast_date": "2025-11-09",
+      "predicted_quantity": 28.642672070972992,
+      "predicted_revenue": 19818.695932697374
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Automotive",
+      "forecast_date": "2025-11-10",
+      "predicted_quantity": 28.42921819928947,
+      "predicted_revenue": 9166.088162962982
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-11",
+      "predicted_quantity": 32.33986978402129,
+      "predicted_revenue": 7967.705469022892
+    },
+    {
+      "product_id": 9,
+      "product_name": "Product 9",
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-12",
+      "predicted_quantity": 33.99760820136103,
+      "predicted_revenue": 6588.962173413553
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Electronics",
+      "forecast_date": "2025-10-14",
+      "predicted_quantity": 41.68912310880526,
+      "predicted_revenue": 5428.678152039927
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Automotive",
+      "forecast_date": "2025-10-15",
+      "predicted_quantity": 11.890723137746203,
+      "predicted_revenue": 7945.442912483923
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Sports",
+      "forecast_date": "2025-10-16",
+      "predicted_quantity": 41.257477233594514,
+      "predicted_revenue": 23931.377636654906
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Electronics",
+      "forecast_date": "2025-10-17",
+      "predicted_quantity": 32.94303245232726,
+      "predicted_revenue": 24079.871571448246
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-18",
+      "predicted_quantity": 18.622262702073712,
+      "predicted_revenue": 14184.713310746884
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Food",
+      "forecast_date": "2025-10-19",
+      "predicted_quantity": 44.28105187360866,
+      "predicted_revenue": 13438.232656433209
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Books",
+      "forecast_date": "2025-10-20",
+      "predicted_quantity": 17.875674820038213,
+      "predicted_revenue": 21475.740525209407
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Books",
+      "forecast_date": "2025-10-21",
+      "predicted_quantity": 14.5973229789513,
+      "predicted_revenue": 14146.962704048588
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Sports",
+      "forecast_date": "2025-10-22",
+      "predicted_quantity": 41.814055491663595,
+      "predicted_revenue": 18682.034603415686
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-23",
+      "predicted_quantity": 33.5234676480523,
+      "predicted_revenue": 9270.148743914384
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Sports",
+      "forecast_date": "2025-10-24",
+      "predicted_quantity": 15.852965260211471,
+      "predicted_revenue": 24883.111795941564
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Food",
+      "forecast_date": "2025-10-25",
+      "predicted_quantity": 37.573284263242236,
+      "predicted_revenue": 5338.995841964976
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Food",
+      "forecast_date": "2025-10-26",
+      "predicted_quantity": 10.091279850307009,
+      "predicted_revenue": 5047.591232882036
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Food",
+      "forecast_date": "2025-10-27",
+      "predicted_quantity": 43.98796306793378,
+      "predicted_revenue": 9972.902006221631
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-28",
+      "predicted_quantity": 35.38171631024219,
+      "predicted_revenue": 21591.64648893111
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Automotive",
+      "forecast_date": "2025-10-29",
+      "predicted_quantity": 17.19047690426892,
+      "predicted_revenue": 17520.193736595276
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Food",
+      "forecast_date": "2025-10-30",
+      "predicted_quantity": 18.613487904444685,
+      "predicted_revenue": 24829.571204712087
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Automotive",
+      "forecast_date": "2025-10-31",
+      "predicted_quantity": 16.103352219545695,
+      "predicted_revenue": 12249.5196926729
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-01",
+      "predicted_quantity": 26.245102732719356,
+      "predicted_revenue": 21698.539291858324
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Toys",
+      "forecast_date": "2025-11-02",
+      "predicted_quantity": 23.97987223865142,
+      "predicted_revenue": 22994.15487641429
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-03",
+      "predicted_quantity": 10.160146125379814,
+      "predicted_revenue": 13710.918345222297
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Automotive",
+      "forecast_date": "2025-11-04",
+      "predicted_quantity": 39.88389938489973,
+      "predicted_revenue": 11701.86380475076
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Food",
+      "forecast_date": "2025-11-05",
+      "predicted_quantity": 43.483944129447856,
+      "predicted_revenue": 7690.297427711987
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Sports",
+      "forecast_date": "2025-11-06",
+      "predicted_quantity": 29.575004145831223,
+      "predicted_revenue": 8907.433706604797
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-07",
+      "predicted_quantity": 15.686146663499878,
+      "predicted_revenue": 14160.258059740223
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Automotive",
+      "forecast_date": "2025-11-08",
+      "predicted_quantity": 46.33216567210756,
+      "predicted_revenue": 9813.875161427684
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Electronics",
+      "forecast_date": "2025-11-09",
+      "predicted_quantity": 47.108500875593776,
+      "predicted_revenue": 9221.403785995319
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Toys",
+      "forecast_date": "2025-11-10",
+      "predicted_quantity": 37.793951887297936,
+      "predicted_revenue": 7673.223137750371
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Beauty",
+      "forecast_date": "2025-11-11",
+      "predicted_quantity": 42.74922883357287,
+      "predicted_revenue": 15582.580630949436
+    },
+    {
+      "product_id": 10,
+      "product_name": "Product 10",
+      "category": "Food",
+      "forecast_date": "2025-11-12",
+      "predicted_quantity": 22.379406702626138,
+      "predicted_revenue": 21041.37567458274
+    }
+  ],
+  "category_forecasts": [
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-10-14",
+      "predicted_revenue": 141751.24536802195
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-10-15",
+      "predicted_revenue": 143379.67920803902
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-10-16",
+      "predicted_revenue": 55996.79217059433
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-10-17",
+      "predicted_revenue": 56035.098285795415
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-10-18",
+      "predicted_revenue": 118927.26426842551
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-10-19",
+      "predicted_revenue": 63623.48172936561
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-10-20",
+      "predicted_revenue": 90662.07215715245
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-10-21",
+      "predicted_revenue": 64840.1929860474
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-10-22",
+      "predicted_revenue": 84469.64605995425
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-10-23",
+      "predicted_revenue": 50774.58406532715
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-10-24",
+      "predicted_revenue": 80264.77028712773
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-10-25",
+      "predicted_revenue": 81427.20975685926
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-10-26",
+      "predicted_revenue": 149975.9683512168
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-10-27",
+      "predicted_revenue": 106006.55962011465
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-10-28",
+      "predicted_revenue": 105397.28565933126
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-10-29",
+      "predicted_revenue": 104794.07163430034
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-10-30",
+      "predicted_revenue": 96986.70504045041
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-10-31",
+      "predicted_revenue": 97363.0330816288
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-11-01",
+      "predicted_revenue": 76451.24885065001
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-11-02",
+      "predicted_revenue": 134593.45344754844
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-11-03",
+      "predicted_revenue": 111956.79819806278
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-11-04",
+      "predicted_revenue": 62711.54057345088
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-11-05",
+      "predicted_revenue": 66854.75181494086
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-11-06",
+      "predicted_revenue": 71571.28049701818
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-11-07",
+      "predicted_revenue": 86626.98341994562
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-11-08",
+      "predicted_revenue": 107413.65081816597
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-11-09",
+      "predicted_revenue": 145514.05066749093
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-11-10",
+      "predicted_revenue": 132129.3272446539
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-11-11",
+      "predicted_revenue": 111689.06742150825
+    },
+    {
+      "category": "Electronics",
+      "forecast_date": "2025-11-12",
+      "predicted_revenue": 74213.42826210405
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-10-14",
+      "predicted_revenue": 120576.6192555693
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-10-15",
+      "predicted_revenue": 81022.8423395261
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-10-16",
+      "predicted_revenue": 120675.65159622273
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-10-17",
+      "predicted_revenue": 102840.94425716708
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-10-18",
+      "predicted_revenue": 145638.4511821542
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-10-19",
+      "predicted_revenue": 59473.60668359154
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-10-20",
+      "predicted_revenue": 69562.24490179235
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-10-21",
+      "predicted_revenue": 64883.906322066054
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-10-22",
+      "predicted_revenue": 132813.95483064587
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-10-23",
+      "predicted_revenue": 127284.72821229533
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-10-24",
+      "predicted_revenue": 75035.44229703558
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-10-25",
+      "predicted_revenue": 147365.07715962676
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-10-26",
+      "predicted_revenue": 66792.30789090166
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-10-27",
+      "predicted_revenue": 52295.17860653457
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-10-28",
+      "predicted_revenue": 104990.90876233243
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-10-29",
+      "predicted_revenue": 113403.3224075718
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-10-30",
+      "predicted_revenue": 56082.70833650765
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-10-31",
+      "predicted_revenue": 126970.7739312528
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-11-01",
+      "predicted_revenue": 52988.40547182242
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-11-02",
+      "predicted_revenue": 119807.67132937224
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-11-03",
+      "predicted_revenue": 134747.34052240406
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-11-04",
+      "predicted_revenue": 118717.07053898678
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-11-05",
+      "predicted_revenue": 98221.54639686042
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-11-06",
+      "predicted_revenue": 74658.68811775954
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-11-07",
+      "predicted_revenue": 109126.63887519792
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-11-08",
+      "predicted_revenue": 79587.77717814347
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-11-09",
+      "predicted_revenue": 106542.22890668176
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-11-10",
+      "predicted_revenue": 109143.23730177783
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-11-11",
+      "predicted_revenue": 139292.0788000372
+    },
+    {
+      "category": "Fashion",
+      "forecast_date": "2025-11-12",
+      "predicted_revenue": 99688.35839431632
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-14",
+      "predicted_revenue": 96197.56687294724
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-15",
+      "predicted_revenue": 78610.63759677482
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-16",
+      "predicted_revenue": 81570.17772375746
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-17",
+      "predicted_revenue": 89395.50527292883
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-18",
+      "predicted_revenue": 111317.09473433282
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-19",
+      "predicted_revenue": 64178.42140285917
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-20",
+      "predicted_revenue": 100448.86918473514
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-21",
+      "predicted_revenue": 146205.27204952954
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-22",
+      "predicted_revenue": 63369.94481242917
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-23",
+      "predicted_revenue": 67668.863990938
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-24",
+      "predicted_revenue": 70383.00944647272
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-25",
+      "predicted_revenue": 119608.72411531332
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-26",
+      "predicted_revenue": 130155.63946557215
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-27",
+      "predicted_revenue": 69608.79012778484
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-28",
+      "predicted_revenue": 137185.39181160927
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-29",
+      "predicted_revenue": 141919.85881570634
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-30",
+      "predicted_revenue": 102774.97762058128
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-10-31",
+      "predicted_revenue": 142988.40191425759
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-01",
+      "predicted_revenue": 132341.47766022803
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-02",
+      "predicted_revenue": 71713.50461671388
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-03",
+      "predicted_revenue": 130760.40630698593
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-04",
+      "predicted_revenue": 77985.57125769655
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-05",
+      "predicted_revenue": 66095.81386809883
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-06",
+      "predicted_revenue": 81022.88407736758
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-07",
+      "predicted_revenue": 123534.32673634736
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-08",
+      "predicted_revenue": 51635.07764425678
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-09",
+      "predicted_revenue": 142485.73394076742
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-10",
+      "predicted_revenue": 67945.41276602383
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-11",
+      "predicted_revenue": 84149.62527140707
+    },
+    {
+      "category": "Home & Garden",
+      "forecast_date": "2025-11-12",
+      "predicted_revenue": 92951.68610240052
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-10-14",
+      "predicted_revenue": 108886.35536150285
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-10-15",
+      "predicted_revenue": 136567.13553242513
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-10-16",
+      "predicted_revenue": 77249.0502193984
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-10-17",
+      "predicted_revenue": 113485.34914481617
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-10-18",
+      "predicted_revenue": 123195.94682118173
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-10-19",
+      "predicted_revenue": 121205.83910520386
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-10-20",
+      "predicted_revenue": 112603.44973320725
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-10-21",
+      "predicted_revenue": 100090.67529486088
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-10-22",
+      "predicted_revenue": 138491.70103858947
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-10-23",
+      "predicted_revenue": 112906.0216954927
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-10-24",
+      "predicted_revenue": 145808.42628470203
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-10-25",
+      "predicted_revenue": 141672.32385452464
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-10-26",
+      "predicted_revenue": 99038.53032999791
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-10-27",
+      "predicted_revenue": 75539.11221628136
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-10-28",
+      "predicted_revenue": 126217.27244942613
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-10-29",
+      "predicted_revenue": 60363.15079057707
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-10-30",
+      "predicted_revenue": 144716.16269499395
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-10-31",
+      "predicted_revenue": 123650.043030305
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-11-01",
+      "predicted_revenue": 87253.55535824373
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-11-02",
+      "predicted_revenue": 137275.1952254957
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-11-03",
+      "predicted_revenue": 125704.85199632637
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-11-04",
+      "predicted_revenue": 65001.4604175118
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-11-05",
+      "predicted_revenue": 106217.07324341303
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-11-06",
+      "predicted_revenue": 141435.99840356974
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-11-07",
+      "predicted_revenue": 145268.72858650683
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-11-08",
+      "predicted_revenue": 135157.6072882798
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-11-09",
+      "predicted_revenue": 62901.27077424529
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-11-10",
+      "predicted_revenue": 139323.7435247994
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-11-11",
+      "predicted_revenue": 131536.93017014084
+    },
+    {
+      "category": "Sports",
+      "forecast_date": "2025-11-12",
+      "predicted_revenue": 145905.71620133688
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-10-14",
+      "predicted_revenue": 50462.43149171567
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-10-15",
+      "predicted_revenue": 105422.2450892505
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-10-16",
+      "predicted_revenue": 81603.9136398773
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-10-17",
+      "predicted_revenue": 75125.11438874342
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-10-18",
+      "predicted_revenue": 74402.72046337785
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-10-19",
+      "predicted_revenue": 76669.66435189964
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-10-20",
+      "predicted_revenue": 116959.73617383336
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-10-21",
+      "predicted_revenue": 115928.68361859136
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-10-22",
+      "predicted_revenue": 114313.18743409246
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-10-23",
+      "predicted_revenue": 77213.27454541708
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-10-24",
+      "predicted_revenue": 65353.98589700253
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-10-25",
+      "predicted_revenue": 135820.30077174673
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-10-26",
+      "predicted_revenue": 53995.20075359635
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-10-27",
+      "predicted_revenue": 141558.9165568393
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-10-28",
+      "predicted_revenue": 57365.92361740855
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-10-29",
+      "predicted_revenue": 62312.38107457841
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-10-30",
+      "predicted_revenue": 114881.57238944047
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-10-31",
+      "predicted_revenue": 141483.5149722282
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-11-01",
+      "predicted_revenue": 72775.02070181182
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-11-02",
+      "predicted_revenue": 63019.97622809535
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-11-03",
+      "predicted_revenue": 136355.9605009561
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-11-04",
+      "predicted_revenue": 134632.18261991628
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-11-05",
+      "predicted_revenue": 61986.2933123854
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-11-06",
+      "predicted_revenue": 128054.99834833515
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-11-07",
+      "predicted_revenue": 146988.12528259816
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-11-08",
+      "predicted_revenue": 58967.46059513395
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-11-09",
+      "predicted_revenue": 144160.8983875888
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-11-10",
+      "predicted_revenue": 133788.3925986666
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-11-11",
+      "predicted_revenue": 112952.71725446644
+    },
+    {
+      "category": "Beauty",
+      "forecast_date": "2025-11-12",
+      "predicted_revenue": 126044.9795530324
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-10-14",
+      "predicted_revenue": 100250.35472780716
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-10-15",
+      "predicted_revenue": 77436.78699127381
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-10-16",
+      "predicted_revenue": 130342.82363239012
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-10-17",
+      "predicted_revenue": 131899.50294198748
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-10-18",
+      "predicted_revenue": 96009.77851589244
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-10-19",
+      "predicted_revenue": 147506.9793408707
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-10-20",
+      "predicted_revenue": 90640.90167539314
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-10-21",
+      "predicted_revenue": 79316.53763252294
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-10-22",
+      "predicted_revenue": 81726.60077189145
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-10-23",
+      "predicted_revenue": 115856.53436371742
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-10-24",
+      "predicted_revenue": 121832.30274850485
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-10-25",
+      "predicted_revenue": 116216.66301417556
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-10-26",
+      "predicted_revenue": 71936.77322313908
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-10-27",
+      "predicted_revenue": 133095.66327575876
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-10-28",
+      "predicted_revenue": 122845.65618340105
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-10-29",
+      "predicted_revenue": 77158.70914483602
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-10-30",
+      "predicted_revenue": 61443.39804417573
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-10-31",
+      "predicted_revenue": 76833.22798723128
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-11-01",
+      "predicted_revenue": 63175.05445914289
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-11-02",
+      "predicted_revenue": 75969.52766352774
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-11-03",
+      "predicted_revenue": 141971.36398516077
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-11-04",
+      "predicted_revenue": 55833.741722055194
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-11-05",
+      "predicted_revenue": 76440.21922725497
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-11-06",
+      "predicted_revenue": 67856.32530894378
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-11-07",
+      "predicted_revenue": 110870.46357869725
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-11-08",
+      "predicted_revenue": 58427.48662952919
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-11-09",
+      "predicted_revenue": 92706.50434621726
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-11-10",
+      "predicted_revenue": 149645.63975622156
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-11-11",
+      "predicted_revenue": 98343.56144129735
+    },
+    {
+      "category": "Books",
+      "forecast_date": "2025-11-12",
+      "predicted_revenue": 116430.28279653854
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-10-14",
+      "predicted_revenue": 62143.335096760835
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-10-15",
+      "predicted_revenue": 107198.75236119315
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-10-16",
+      "predicted_revenue": 149848.29678763723
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-10-17",
+      "predicted_revenue": 64733.42748262755
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-10-18",
+      "predicted_revenue": 85923.53584957335
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-10-19",
+      "predicted_revenue": 52254.61660661148
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-10-20",
+      "predicted_revenue": 136561.80524740164
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-10-21",
+      "predicted_revenue": 146251.07676146476
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-10-22",
+      "predicted_revenue": 60124.91483925827
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-10-23",
+      "predicted_revenue": 97873.68481426123
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-10-24",
+      "predicted_revenue": 86685.28099649728
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-10-25",
+      "predicted_revenue": 59936.71713189176
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-10-26",
+      "predicted_revenue": 111550.45998944176
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-10-27",
+      "predicted_revenue": 70918.96110170345
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-10-28",
+      "predicted_revenue": 56963.07347312838
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-10-29",
+      "predicted_revenue": 113910.6928891064
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-10-30",
+      "predicted_revenue": 146879.98979040273
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-10-31",
+      "predicted_revenue": 91245.2075404372
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-11-01",
+      "predicted_revenue": 144124.28210181807
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-11-02",
+      "predicted_revenue": 53011.7709636004
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-11-03",
+      "predicted_revenue": 125491.47280527576
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-11-04",
+      "predicted_revenue": 138053.4036018232
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-11-05",
+      "predicted_revenue": 100111.8097158286
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-11-06",
+      "predicted_revenue": 139226.15286815597
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-11-07",
+      "predicted_revenue": 80817.36539067338
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-11-08",
+      "predicted_revenue": 106899.83511210521
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-11-09",
+      "predicted_revenue": 64218.40780463038
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-11-10",
+      "predicted_revenue": 50684.80574398232
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-11-11",
+      "predicted_revenue": 110297.60175013695
+    },
+    {
+      "category": "Automotive",
+      "forecast_date": "2025-11-12",
+      "predicted_revenue": 87523.13738972816
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-10-14",
+      "predicted_revenue": 68324.26161613339
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-10-15",
+      "predicted_revenue": 90839.79996571408
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-10-16",
+      "predicted_revenue": 149513.26434394048
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-10-17",
+      "predicted_revenue": 110389.40270472529
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-10-18",
+      "predicted_revenue": 54902.17757855911
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-10-19",
+      "predicted_revenue": 149186.79854948385
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-10-20",
+      "predicted_revenue": 94951.56930441153
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-10-21",
+      "predicted_revenue": 115541.42094460929
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-10-22",
+      "predicted_revenue": 139884.51254780754
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-10-23",
+      "predicted_revenue": 95989.81193487288
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-10-24",
+      "predicted_revenue": 108574.05764122462
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-10-25",
+      "predicted_revenue": 98171.3077009152
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-10-26",
+      "predicted_revenue": 113930.09584382425
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-10-27",
+      "predicted_revenue": 73741.22127430097
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-10-28",
+      "predicted_revenue": 138507.49237693264
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-10-29",
+      "predicted_revenue": 52884.46477380938
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-10-30",
+      "predicted_revenue": 70936.65477824036
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-10-31",
+      "predicted_revenue": 134211.08258758343
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-11-01",
+      "predicted_revenue": 119944.86390903394
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-11-02",
+      "predicted_revenue": 63259.61548401511
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-11-03",
+      "predicted_revenue": 108370.24786064406
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-11-04",
+      "predicted_revenue": 123151.70604922199
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-11-05",
+      "predicted_revenue": 81187.37263848087
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-11-06",
+      "predicted_revenue": 134175.28688932228
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-11-07",
+      "predicted_revenue": 95422.55256219939
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-11-08",
+      "predicted_revenue": 108236.19748208403
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-11-09",
+      "predicted_revenue": 53591.55849509223
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-11-10",
+      "predicted_revenue": 106146.95418275648
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-11-11",
+      "predicted_revenue": 64995.85024399693
+    },
+    {
+      "category": "Toys",
+      "forecast_date": "2025-11-12",
+      "predicted_revenue": 108562.704679802
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-10-14",
+      "predicted_revenue": 134841.97948100342
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-10-15",
+      "predicted_revenue": 128413.78859915139
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-10-16",
+      "predicted_revenue": 105895.54791199384
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-10-17",
+      "predicted_revenue": 146342.7586625143
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-10-18",
+      "predicted_revenue": 136284.49111865344
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-10-19",
+      "predicted_revenue": 68974.63088606537
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-10-20",
+      "predicted_revenue": 63008.16332387297
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-10-21",
+      "predicted_revenue": 138300.3938224312
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-10-22",
+      "predicted_revenue": 89086.07371920551
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-10-23",
+      "predicted_revenue": 82096.20738488209
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-10-24",
+      "predicted_revenue": 57702.76548643556
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-10-25",
+      "predicted_revenue": 135874.6151905777
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-10-26",
+      "predicted_revenue": 89809.11977917969
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-10-27",
+      "predicted_revenue": 128954.62951259766
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-10-28",
+      "predicted_revenue": 69467.62964471304
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-10-29",
+      "predicted_revenue": 68112.40812063204
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-10-30",
+      "predicted_revenue": 83275.15665578932
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-10-31",
+      "predicted_revenue": 122211.10795923095
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-11-01",
+      "predicted_revenue": 82595.23912722543
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-11-02",
+      "predicted_revenue": 63629.914987811964
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-11-03",
+      "predicted_revenue": 77824.33681311065
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-11-04",
+      "predicted_revenue": 57675.630463791014
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-11-05",
+      "predicted_revenue": 145622.7847016299
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-11-06",
+      "predicted_revenue": 54217.48811071634
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-11-07",
+      "predicted_revenue": 64319.0413253724
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-11-08",
+      "predicted_revenue": 79973.63571841759
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-11-09",
+      "predicted_revenue": 86592.72397110666
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-11-10",
+      "predicted_revenue": 127928.63749290112
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-11-11",
+      "predicted_revenue": 148489.00640592806
+    },
+    {
+      "category": "Food",
+      "forecast_date": "2025-11-12",
+      "predicted_revenue": 128053.59731200697
+    }
+  ],
+  "accuracy_metrics": {
+    "rmse": 12.5,
+    "mae": 8.3,
+    "r2": 0.85,
+    "accuracy_percentage": 91.7
+  }
+}

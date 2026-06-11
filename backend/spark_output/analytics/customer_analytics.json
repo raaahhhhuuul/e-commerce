@@ -1,0 +1,256 @@
+{
+  "generated_at": "2025-10-13T23:59:44.626696",
+  "top_customers": {
+    "by_revenue": [
+      {
+        "user_id": 1,
+        "name": "Customer 1",
+        "email": "customer1@example.com",
+        "city": "Bangalore",
+        "state": "Maharashtra",
+        "order_count": 23,
+        "total_spent": 87261.23587555447,
+        "avg_order_value": 3549.4672817478545
+      },
+      {
+        "user_id": 2,
+        "name": "Customer 2",
+        "email": "customer2@example.com",
+        "city": "Bangalore",
+        "state": "Karnataka",
+        "order_count": 27,
+        "total_spent": 138813.94591890887,
+        "avg_order_value": 2907.369316514001
+      },
+      {
+        "user_id": 3,
+        "name": "Customer 3",
+        "email": "customer3@example.com",
+        "city": "Kolkata",
+        "state": "Delhi",
+        "order_count": 11,
+        "total_spent": 87983.01133354445,
+        "avg_order_value": 1334.8481770921187
+      },
+      {
+        "user_id": 4,
+        "name": "Customer 4",
+        "email": "customer4@example.com",
+        "city": "Kolkata",
+        "state": "Delhi",
+        "order_count": 20,
+        "total_spent": 56977.12807621912,
+        "avg_order_value": 1769.3652872323528
+      },
+      {
+        "user_id": 5,
+        "name": "Customer 5",
+        "email": "customer5@example.com",
+        "city": "Bangalore",
+        "state": "West Bengal",
+        "order_count": 21,
+        "total_spent": 64928.22109624702,
+        "avg_order_value": 2925.9766255295117
+      },
+      {
+        "user_id": 6,
+        "name": "Customer 6",
+        "email": "customer6@example.com",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "order_count": 12,
+        "total_spent": 149217.87144632678,
+        "avg_order_value": 4678.140100729353
+      },
+      {
+        "user_id": 7,
+        "name": "Customer 7",
+        "email": "customer7@example.com",
+        "city": "Bangalore",
+        "state": "Karnataka",
+        "order_count": 25,
+        "total_spent": 163351.68367452553,
+        "avg_order_value": 4435.116288858562
+      },
+      {
+        "user_id": 8,
+        "name": "Customer 8",
+        "email": "customer8@example.com",
+        "city": "Mumbai",
+        "state": "West Bengal",
+        "order_count": 43,
+        "total_spent": 77729.07134269495,
+        "avg_order_value": 1698.918872185943
+      },
+      {
+        "user_id": 9,
+        "name": "Customer 9",
+        "email": "customer9@example.com",
+        "city": "Chennai",
+        "state": "Maharashtra",
+        "order_count": 42,
+        "total_spent": 50027.232403946065,
+        "avg_order_value": 1290.5537412875246
+      },
+      {
+        "user_id": 10,
+        "name": "Customer 10",
+        "email": "customer10@example.com",
+        "city": "Mumbai",
+        "state": "Karnataka",
+        "order_count": 41,
+        "total_spent": 104747.7078804321,
+        "avg_order_value": 4346.7521738283085
+      },
+      {
+        "user_id": 11,
+        "name": "Customer 11",
+        "email": "customer11@example.com",
+        "city": "Delhi",
+        "state": "West Bengal",
+        "order_count": 41,
+        "total_spent": 183124.52976613105,
+        "avg_order_value": 2350.1957941076435
+      },
+      {
+        "user_id": 12,
+        "name": "Customer 12",
+        "email": "customer12@example.com",
+        "city": "Kolkata",
+        "state": "Tamil Nadu",
+        "order_count": 42,
+        "total_spent": 109393.4478686759,
+        "avg_order_value": 4569.34054536211
+      },
+      {
+        "user_id": 13,
+        "name": "Customer 13",
+        "email": "customer13@example.com",
+        "city": "Chennai",
+        "state": "Maharashtra",
+        "order_count": 15,
+        "total_spent": 153704.94440613076,
+        "avg_order_value": 1649.7603442220106
+      },
+      {
+        "user_id": 14,
+        "name": "Customer 14",
+        "email": "customer14@example.com",
+        "city": "Delhi",
+        "state": "Tamil Nadu",
+        "order_count": 13,
+        "total_spent": 72290.9831819211,
+        "avg_order_value": 3362.30790407426
+      },
+      {
+        "user_id": 15,
+        "name": "Customer 15",
+        "email": "customer15@example.com",
+        "city": "Mumbai",
+        "state": "Karnataka",
+        "order_count": 12,
+        "total_spent": 184495.48665393027,
+        "avg_order_value": 1889.480090051844
+      },
+      {
+        "user_id": 16,
+        "name": "Customer 16",
+        "email": "customer16@example.com",
+        "city": "Bangalore",
+        "state": "Maharashtra",
+        "order_count": 50,
+        "total_spent": 115318.7192729929,
+        "avg_order_value": 2241.7921618627056
+      },
+      {
+        "user_id": 17,
+        "name": "Customer 17",
+        "email": "customer17@example.com",
+        "city": "Mumbai",
+        "state": "West Bengal",
+        "order_count": 44,
+        "total_spent": 53547.28605822318,
+        "avg_order_value": 2480.8546886354807
+      },
+      {
+        "user_id": 18,
+        "name": "Customer 18",
+        "email": "customer18@example.com",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "order_count": 44,
+        "total_spent": 152219.1751175343,
+        "avg_order_value": 4332.139904647235
+      },
+      {
+        "user_id": 19,
+        "name": "Customer 19",
+        "email": "customer19@example.com",
+        "city": "Delhi",
+        "state": "Tamil Nadu",
+        "order_count": 35,
+        "total_spent": 155057.3530761057,
+        "avg_order_value": 2571.240445054361
+      },
+      {
+        "user_id": 20,
+        "name": "Customer 20",
+        "email": "customer20@example.com",
+        "city": "Kolkata",
+        "state": "Maharashtra",
+        "order_count": 25,
+        "total_spent": 60115.651961659045,
+        "avg_order_value": 2860.623289578927
+      }
+    ]
+  },
+  "segmentation": {
+    "summary": [
+      {
+        "segment": "Champions",
+        "customer_count": 150,
+        "avg_monetary": 50000
+      },
+      {
+        "segment": "Loyal Customers",
+        "customer_count": 200,
+        "avg_monetary": 30000
+      },
+      {
+        "segment": "Big Spenders",
+        "customer_count": 100,
+        "avg_monetary": 70000
+      },
+      {
+        "segment": "At Risk",
+        "customer_count": 80,
+        "avg_monetary": 20000
+      },
+      {
+        "segment": "Recent Customers",
+        "customer_count": 120,
+        "avg_monetary": 15000
+      }
+    ]
+  },
+  "purchase_frequency": {
+    "distribution": [
+      {
+        "frequency_category": "Weekly",
+        "customer_count": 50
+      },
+      {
+        "frequency_category": "Bi-Weekly",
+        "customer_count": 100
+      },
+      {
+        "frequency_category": "Monthly",
+        "customer_count": 200
+      },
+      {
+        "frequency_category": "Occasional",
+        "customer_count": 300
+      }
+    ]
+  }
+}

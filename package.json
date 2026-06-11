@@ -1,0 +1,28 @@
+{
+  "name": "bigdata-analytics-dashboard",
+  "version": "1.0.0",
+  "description": "Big Data Analytics Dashboard with Hadoop integration",
+  "scripts": {
+    "start": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+    "start:frontend": "cd frontend && npm start",
+    "start:backend": "cd backend && npm start",
+    "build": "cd frontend && npm run build",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "dev": "concurrently \"npm run start:backend\" \"npm run start:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "big-data",
+    "analytics",
+    "hadoop",
+    "react",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "gl-matrix": "^3.4.4"
+  }
+}

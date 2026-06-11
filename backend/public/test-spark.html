@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spark API Test</title>
+    <style>
+        body { font-family: Arial; padding: 20px; background: #1a1a1a; color: #fff; }
+        button { padding: 10px 20px; margin: 5px; cursor: pointer; }
+        pre { background: #2a2a2a; padding: 15px; border-radius: 5px; overflow: auto; }
+        .success { color: #4ade80; }
+        .error { color: #f87171; }
+    </style>
+</head>
+<body>
+    <h1>⚡ Spark API Test</h1>
+    <button onclick="testAPI()">Test All Endpoints</button>
+    <button onclick="testSales()">Test Sales Analytics</button>
+    <button onclick="testDashboard()">Test Dashboard</button>
+    <div id="results"></div>
+
+    <script>
+        const API_BASE = 'http://localhost:5000/api';
+
+        async function testAPI() {
+            const results = document.getElementById('results');
+            results.innerHTML = '<h3>Testing...</h3>';
+            
+            const endpoints = [
+                '/spark/sales-analytics',
+                '/spark/product-analytics',
+                '/spark/customer-analytics',
+                '/spark/dashboard'
+            ];
+            
+            let html = '<h3>Results:</h3>';
+            
+            for (const endpoint of endpoints) {
+                try {
+                    const response = await fetch(`${API_BASE}${endpoint}`);
+                    const data = await response.json();
+                    html += `<div class="success">✅ ${endpoint}: ${response.status}</div>`;
+                    html += `<pre>${JSON.stringify(data, null, 2).substring(0, 500)}...</pre>`;
+                } catch (error) {
+                    html += `<div class="error">❌ ${endpoint}: ${error.message}</div>`;
+                }
+            }
+            
+            results.innerHTML = html;
+        }
+
+        async function testSales() {
+            const results = document.getElementById('results');
+            try {
+                const response = await fetch(`${API_BASE}/spark/sales-analytics`);
+                const data = await response.json();
+                results.innerHTML = `<h3 class="success">✅ Sales Analytics</h3><pre>${JSON.stringify(data, null, 2)}</pre>`;
+            } catch (error) {
+                results.innerHTML = `<h3 class="error">❌ Error</h3><pre>${error.message}</pre>`;
+            }
+        }
+
+        async function testDashboard() {
+            const results = document.getElementById('results');
+            try {
+                const response = await fetch(`${API_BASE}/spark/dashboard`);
+                const data = await response.json();
+                results.innerHTML = `<h3 class="success">✅ Dashboard</h3><pre>${JSON.stringify(data, null, 2)}</pre>`;
+            } catch (error) {
+                results.innerHTML = `<h3 class="error">❌ Error</h3><pre>${error.message}</pre>`;
+            }
+        }
+    </script>
+</body>
+</html>

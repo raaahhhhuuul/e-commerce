@@ -1,0 +1,326 @@
+{
+  "generated_at": "2025-10-13T23:59:44.622104",
+  "performance": {
+    "best_performers": [
+      {
+        "product_id": 1,
+        "name": "Product 1",
+        "category": "Toys",
+        "price": 3195.2446582119455,
+        "order_count": 127,
+        "total_quantity_sold": 159,
+        "total_revenue": 191549.45160432617
+      },
+      {
+        "product_id": 2,
+        "name": "Product 2",
+        "category": "Home & Garden",
+        "price": 4191.1348639716625,
+        "order_count": 172,
+        "total_quantity_sold": 310,
+        "total_revenue": 182980.96982108848
+      },
+      {
+        "product_id": 3,
+        "name": "Product 3",
+        "category": "Fashion",
+        "price": 3159.981604212255,
+        "order_count": 131,
+        "total_quantity_sold": 102,
+        "total_revenue": 73925.84386622679
+      },
+      {
+        "product_id": 4,
+        "name": "Product 4",
+        "category": "Sports",
+        "price": 3643.416789263445,
+        "order_count": 154,
+        "total_quantity_sold": 378,
+        "total_revenue": 75006.1061298982
+      },
+      {
+        "product_id": 5,
+        "name": "Product 5",
+        "category": "Electronics",
+        "price": 4621.115960514179,
+        "order_count": 98,
+        "total_quantity_sold": 307,
+        "total_revenue": 70870.6362389534
+      },
+      {
+        "product_id": 6,
+        "name": "Product 6",
+        "category": "Home & Garden",
+        "price": 3095.2872867806336,
+        "order_count": 104,
+        "total_quantity_sold": 313,
+        "total_revenue": 85963.0002232348
+      },
+      {
+        "product_id": 7,
+        "name": "Product 7",
+        "category": "Home & Garden",
+        "price": 743.1206784641769,
+        "order_count": 86,
+        "total_quantity_sold": 255,
+        "total_revenue": 173162.82880624267
+      },
+      {
+        "product_id": 8,
+        "name": "Product 8",
+        "category": "Fashion",
+        "price": 1913.541052663611,
+        "order_count": 180,
+        "total_quantity_sold": 356,
+        "total_revenue": 154535.13434720918
+      },
+      {
+        "product_id": 9,
+        "name": "Product 9",
+        "category": "Sports",
+        "price": 1663.661254333493,
+        "order_count": 62,
+        "total_quantity_sold": 309,
+        "total_revenue": 148972.7574010538
+      },
+      {
+        "product_id": 10,
+        "name": "Product 10",
+        "category": "Fashion",
+        "price": 1941.2502328367982,
+        "order_count": 174,
+        "total_quantity_sold": 281,
+        "total_revenue": 70691.51678696401
+      }
+    ]
+  },
+  "categories": [
+    {
+      "category": "Electronics",
+      "order_count": 463,
+      "total_revenue": 360708.4384326651
+    },
+    {
+      "category": "Fashion",
+      "order_count": 774,
+      "total_revenue": 287055.42297875276
+    },
+    {
+      "category": "Home & Garden",
+      "order_count": 293,
+      "total_revenue": 261747.7379104716
+    },
+    {
+      "category": "Sports",
+      "order_count": 787,
+      "total_revenue": 218942.68397359335
+    },
+    {
+      "category": "Beauty",
+      "order_count": 781,
+      "total_revenue": 451041.55403211905
+    },
+    {
+      "category": "Books",
+      "order_count": 361,
+      "total_revenue": 435415.434261792
+    },
+    {
+      "category": "Automotive",
+      "order_count": 720,
+      "total_revenue": 225709.31374215917
+    },
+    {
+      "category": "Toys",
+      "order_count": 778,
+      "total_revenue": 405040.4016604936
+    },
+    {
+      "category": "Food",
+      "order_count": 741,
+      "total_revenue": 219803.7345977673
+    }
+  ],
+  "trending": [
+    {
+      "product_id": 1,
+      "name": "Product 1",
+      "category": "Electronics",
+      "recent_sales": 95,
+      "previous_sales": 16,
+      "trend_percentage": 59.43302523216428,
+      "trend_status": "Rising \ud83d\udcc8"
+    },
+    {
+      "product_id": 2,
+      "name": "Product 2",
+      "category": "Automotive",
+      "recent_sales": 68,
+      "previous_sales": 47,
+      "trend_percentage": 69.59963878643265,
+      "trend_status": "Rising \ud83d\udcc8"
+    },
+    {
+      "product_id": 3,
+      "name": "Product 3",
+      "category": "Electronics",
+      "recent_sales": 24,
+      "previous_sales": 38,
+      "trend_percentage": 30.435470892873326,
+      "trend_status": "Rising \ud83d\udcc8"
+    },
+    {
+      "product_id": 4,
+      "name": "Product 4",
+      "category": "Food",
+      "recent_sales": 66,
+      "previous_sales": 46,
+      "trend_percentage": 69.11040214525059,
+      "trend_status": "Hot \ud83d\udd25"
+    },
+    {
+      "product_id": 5,
+      "name": "Product 5",
+      "category": "Electronics",
+      "recent_sales": 80,
+      "previous_sales": 45,
+      "trend_percentage": 57.88670494751534,
+      "trend_status": "Hot \ud83d\udd25"
+    },
+    {
+      "product_id": 6,
+      "name": "Product 6",
+      "category": "Fashion",
+      "recent_sales": 59,
+      "previous_sales": 18,
+      "trend_percentage": 37.81290103056352,
+      "trend_status": "Hot \ud83d\udd25"
+    },
+    {
+      "product_id": 7,
+      "name": "Product 7",
+      "category": "Fashion",
+      "recent_sales": 51,
+      "previous_sales": 18,
+      "trend_percentage": 76.82773865895656,
+      "trend_status": "Hot \ud83d\udd25"
+    },
+    {
+      "product_id": 8,
+      "name": "Product 8",
+      "category": "Toys",
+      "recent_sales": 74,
+      "previous_sales": 15,
+      "trend_percentage": 66.05891777041117,
+      "trend_status": "Hot \ud83d\udd25"
+    },
+    {
+      "product_id": 9,
+      "name": "Product 9",
+      "category": "Books",
+      "recent_sales": 68,
+      "previous_sales": 12,
+      "trend_percentage": 29.11706593230882,
+      "trend_status": "Rising \ud83d\udcc8"
+    },
+    {
+      "product_id": 10,
+      "name": "Product 10",
+      "category": "Beauty",
+      "recent_sales": 34,
+      "previous_sales": 25,
+      "trend_percentage": -9.468876249926526,
+      "trend_status": "Rising \ud83d\udcc8"
+    },
+    {
+      "product_id": 11,
+      "name": "Product 11",
+      "category": "Toys",
+      "recent_sales": 76,
+      "previous_sales": 31,
+      "trend_percentage": 73.05977349114093,
+      "trend_status": "Hot \ud83d\udd25"
+    },
+    {
+      "product_id": 12,
+      "name": "Product 12",
+      "category": "Home & Garden",
+      "recent_sales": 72,
+      "previous_sales": 23,
+      "trend_percentage": 26.154198708300697,
+      "trend_status": "Stable \u27a1\ufe0f"
+    },
+    {
+      "product_id": 13,
+      "name": "Product 13",
+      "category": "Automotive",
+      "recent_sales": 95,
+      "previous_sales": 47,
+      "trend_percentage": 92.54425861097515,
+      "trend_status": "Hot \ud83d\udd25"
+    },
+    {
+      "product_id": 14,
+      "name": "Product 14",
+      "category": "Automotive",
+      "recent_sales": 35,
+      "previous_sales": 40,
+      "trend_percentage": 31.117017718870784,
+      "trend_status": "Rising \ud83d\udcc8"
+    },
+    {
+      "product_id": 15,
+      "name": "Product 15",
+      "category": "Automotive",
+      "recent_sales": 49,
+      "previous_sales": 10,
+      "trend_percentage": 60.09672617672122,
+      "trend_status": "Hot \ud83d\udd25"
+    },
+    {
+      "product_id": 16,
+      "name": "Product 16",
+      "category": "Food",
+      "recent_sales": 24,
+      "previous_sales": 11,
+      "trend_percentage": -2.231111020454435,
+      "trend_status": "Stable \u27a1\ufe0f"
+    },
+    {
+      "product_id": 17,
+      "name": "Product 17",
+      "category": "Fashion",
+      "recent_sales": 98,
+      "previous_sales": 14,
+      "trend_percentage": 71.36215619831799,
+      "trend_status": "Hot \ud83d\udd25"
+    },
+    {
+      "product_id": 18,
+      "name": "Product 18",
+      "category": "Fashion",
+      "recent_sales": 23,
+      "previous_sales": 49,
+      "trend_percentage": 57.29045105153946,
+      "trend_status": "Hot \ud83d\udd25"
+    },
+    {
+      "product_id": 19,
+      "name": "Product 19",
+      "category": "Electronics",
+      "recent_sales": 72,
+      "previous_sales": 42,
+      "trend_percentage": 64.40290489765196,
+      "trend_status": "Hot \ud83d\udd25"
+    },
+    {
+      "product_id": 20,
+      "name": "Product 20",
+      "category": "Toys",
+      "recent_sales": 29,
+      "previous_sales": 10,
+      "trend_percentage": -19.9726930877938,
+      "trend_status": "Hot \ud83d\udd25"
+    }
+  ]
+}

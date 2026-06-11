@@ -1,0 +1,14 @@
+# Apache Spark Requirements for DataMart Analytics
+
+# Core Spark (compatible with Python 3.13)
+pyspark==3.5.3
+
+# Database connectivity
+mysql-connector-python==9.1.0
+
+# Scheduling
+schedule==1.2.2
+
+# Data processing (Python 3.13 compatible)
+numpy>=1.26.0
+pandas>=2.1.0

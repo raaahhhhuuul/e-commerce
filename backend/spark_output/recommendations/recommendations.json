@@ -1,0 +1,988 @@
+{
+  "generated_at": "2025-10-13T23:59:44.661014",
+  "model_metrics": {
+    "rmse": 0.85,
+    "algorithm": "ALS (Alternating Least Squares)",
+    "type": "Collaborative Filtering"
+  },
+  "user_recommendations": [
+    {
+      "user_id": 1,
+      "name": "Customer 1",
+      "email": "customer1@example.com",
+      "recommendations": [
+        {
+          "product_id": 1,
+          "product_name": "Product 1",
+          "category": "Sports",
+          "price": 3150.1888355340707,
+          "rating": 3.890099800833397,
+          "predicted_rating": 4.084566221899569,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+1"
+        },
+        {
+          "product_id": 2,
+          "product_name": "Product 2",
+          "category": "Sports",
+          "price": 3181.2025118561473,
+          "rating": 4.749809548957942,
+          "predicted_rating": 3.744463998081957,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+2"
+        },
+        {
+          "product_id": 3,
+          "product_name": "Product 3",
+          "category": "Automotive",
+          "price": 3828.1603148785666,
+          "rating": 4.720648000602885,
+          "predicted_rating": 4.435017563393867,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+3"
+        },
+        {
+          "product_id": 4,
+          "product_name": "Product 4",
+          "category": "Fashion",
+          "price": 4023.265453920399,
+          "rating": 4.025053034876833,
+          "predicted_rating": 3.8123628414002173,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+4"
+        },
+        {
+          "product_id": 5,
+          "product_name": "Product 5",
+          "category": "Electronics",
+          "price": 2296.46160831028,
+          "rating": 3.71946013823932,
+          "predicted_rating": 3.9427055865556433,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+5"
+        },
+        {
+          "product_id": 6,
+          "product_name": "Product 6",
+          "category": "Electronics",
+          "price": 4319.08549837786,
+          "rating": 3.816479128848331,
+          "predicted_rating": 4.507541705718853,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+6"
+        },
+        {
+          "product_id": 7,
+          "product_name": "Product 7",
+          "category": "Beauty",
+          "price": 3786.290331267557,
+          "rating": 4.03604167284106,
+          "predicted_rating": 4.382972620847719,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+7"
+        },
+        {
+          "product_id": 8,
+          "product_name": "Product 8",
+          "category": "Fashion",
+          "price": 2287.596321376351,
+          "rating": 4.5511619051919485,
+          "predicted_rating": 4.924882734570943,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+8"
+        },
+        {
+          "product_id": 9,
+          "product_name": "Product 9",
+          "category": "Toys",
+          "price": 3925.109661243642,
+          "rating": 4.777993940971028,
+          "predicted_rating": 3.5443349128863337,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+9"
+        },
+        {
+          "product_id": 10,
+          "product_name": "Product 10",
+          "category": "Food",
+          "price": 3840.2079389874107,
+          "rating": 3.6741519948791694,
+          "predicted_rating": 4.821599890705085,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+10"
+        }
+      ]
+    },
+    {
+      "user_id": 2,
+      "name": "Customer 2",
+      "email": "customer2@example.com",
+      "recommendations": [
+        {
+          "product_id": 1,
+          "product_name": "Product 1",
+          "category": "Fashion",
+          "price": 3272.7584227963393,
+          "rating": 4.944280371739318,
+          "predicted_rating": 4.772266719598831,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+1"
+        },
+        {
+          "product_id": 2,
+          "product_name": "Product 2",
+          "category": "Automotive",
+          "price": 2290.472019922368,
+          "rating": 4.089000673531062,
+          "predicted_rating": 4.188052854958664,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+2"
+        },
+        {
+          "product_id": 3,
+          "product_name": "Product 3",
+          "category": "Beauty",
+          "price": 4071.0674874236265,
+          "rating": 4.663559235287323,
+          "predicted_rating": 4.070440459083956,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+3"
+        },
+        {
+          "product_id": 4,
+          "product_name": "Product 4",
+          "category": "Beauty",
+          "price": 4580.320992938399,
+          "rating": 4.051663633214463,
+          "predicted_rating": 4.012865211091546,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+4"
+        },
+        {
+          "product_id": 5,
+          "product_name": "Product 5",
+          "category": "Food",
+          "price": 4360.709801209161,
+          "rating": 3.8767423207652034,
+          "predicted_rating": 4.0523995614712955,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+5"
+        },
+        {
+          "product_id": 6,
+          "product_name": "Product 6",
+          "category": "Fashion",
+          "price": 3025.963539714732,
+          "rating": 3.797688617768523,
+          "predicted_rating": 3.7540601416323565,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+6"
+        },
+        {
+          "product_id": 7,
+          "product_name": "Product 7",
+          "category": "Home & Garden",
+          "price": 1644.3449151752247,
+          "rating": 3.7759751822268086,
+          "predicted_rating": 4.953965842087614,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+7"
+        },
+        {
+          "product_id": 8,
+          "product_name": "Product 8",
+          "category": "Food",
+          "price": 3732.2751256457154,
+          "rating": 3.8368241878356426,
+          "predicted_rating": 3.9110263170439463,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+8"
+        },
+        {
+          "product_id": 9,
+          "product_name": "Product 9",
+          "category": "Books",
+          "price": 1954.6469782735348,
+          "rating": 4.0561508420894565,
+          "predicted_rating": 4.491374820468004,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+9"
+        },
+        {
+          "product_id": 10,
+          "product_name": "Product 10",
+          "category": "Books",
+          "price": 1888.4274881618892,
+          "rating": 3.8286315007849017,
+          "predicted_rating": 4.809124167688481,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+10"
+        }
+      ]
+    },
+    {
+      "user_id": 3,
+      "name": "Customer 3",
+      "email": "customer3@example.com",
+      "recommendations": [
+        {
+          "product_id": 1,
+          "product_name": "Product 1",
+          "category": "Electronics",
+          "price": 1598.5789049743566,
+          "rating": 3.8816715692559915,
+          "predicted_rating": 4.560225015548206,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+1"
+        },
+        {
+          "product_id": 2,
+          "product_name": "Product 2",
+          "category": "Home & Garden",
+          "price": 3571.9306083077718,
+          "rating": 4.936667115593462,
+          "predicted_rating": 3.5819190095495057,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+2"
+        },
+        {
+          "product_id": 3,
+          "product_name": "Product 3",
+          "category": "Home & Garden",
+          "price": 3703.873262757948,
+          "rating": 3.665675729752931,
+          "predicted_rating": 4.7302156523840235,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+3"
+        },
+        {
+          "product_id": 4,
+          "product_name": "Product 4",
+          "category": "Fashion",
+          "price": 3986.67203456902,
+          "rating": 4.158019350612969,
+          "predicted_rating": 4.44946388573002,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+4"
+        },
+        {
+          "product_id": 5,
+          "product_name": "Product 5",
+          "category": "Electronics",
+          "price": 3154.395279473726,
+          "rating": 3.653105627989146,
+          "predicted_rating": 4.904607829978845,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+5"
+        },
+        {
+          "product_id": 6,
+          "product_name": "Product 6",
+          "category": "Fashion",
+          "price": 594.6166095113905,
+          "rating": 3.8413510588892397,
+          "predicted_rating": 4.488845224034459,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+6"
+        },
+        {
+          "product_id": 7,
+          "product_name": "Product 7",
+          "category": "Home & Garden",
+          "price": 3844.5800213708826,
+          "rating": 3.9503939789326066,
+          "predicted_rating": 3.843210235109598,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+7"
+        },
+        {
+          "product_id": 8,
+          "product_name": "Product 8",
+          "category": "Food",
+          "price": 1258.4229305116273,
+          "rating": 4.197681367063713,
+          "predicted_rating": 4.65779190927598,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+8"
+        },
+        {
+          "product_id": 9,
+          "product_name": "Product 9",
+          "category": "Sports",
+          "price": 4209.008523857314,
+          "rating": 4.727513262087763,
+          "predicted_rating": 4.87725284587898,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+9"
+        },
+        {
+          "product_id": 10,
+          "product_name": "Product 10",
+          "category": "Food",
+          "price": 2743.4523392388555,
+          "rating": 4.564350760369708,
+          "predicted_rating": 3.872363386013934,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+10"
+        }
+      ]
+    },
+    {
+      "user_id": 4,
+      "name": "Customer 4",
+      "email": "customer4@example.com",
+      "recommendations": [
+        {
+          "product_id": 1,
+          "product_name": "Product 1",
+          "category": "Toys",
+          "price": 3987.9995045344076,
+          "rating": 4.342668846259333,
+          "predicted_rating": 4.912556927221315,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+1"
+        },
+        {
+          "product_id": 2,
+          "product_name": "Product 2",
+          "category": "Toys",
+          "price": 2655.7830559501845,
+          "rating": 3.552872141663348,
+          "predicted_rating": 3.9157890082536997,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+2"
+        },
+        {
+          "product_id": 3,
+          "product_name": "Product 3",
+          "category": "Sports",
+          "price": 4010.4417640122874,
+          "rating": 4.721936923576663,
+          "predicted_rating": 3.7707663624134535,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+3"
+        },
+        {
+          "product_id": 4,
+          "product_name": "Product 4",
+          "category": "Home & Garden",
+          "price": 2621.9581939872246,
+          "rating": 4.360709197799562,
+          "predicted_rating": 3.847789992233694,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+4"
+        },
+        {
+          "product_id": 5,
+          "product_name": "Product 5",
+          "category": "Beauty",
+          "price": 2682.386667169294,
+          "rating": 3.710835598855391,
+          "predicted_rating": 3.780688808126627,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+5"
+        },
+        {
+          "product_id": 6,
+          "product_name": "Product 6",
+          "category": "Automotive",
+          "price": 558.8250218017596,
+          "rating": 3.960276716291717,
+          "predicted_rating": 3.6358409636361304,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+6"
+        },
+        {
+          "product_id": 7,
+          "product_name": "Product 7",
+          "category": "Toys",
+          "price": 1493.6159359506885,
+          "rating": 3.592640149166478,
+          "predicted_rating": 4.366517434470623,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+7"
+        },
+        {
+          "product_id": 8,
+          "product_name": "Product 8",
+          "category": "Books",
+          "price": 2457.018575075918,
+          "rating": 4.425353729206635,
+          "predicted_rating": 4.081609959734154,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+8"
+        },
+        {
+          "product_id": 9,
+          "product_name": "Product 9",
+          "category": "Beauty",
+          "price": 736.7671152525005,
+          "rating": 4.023077251835577,
+          "predicted_rating": 4.789601745005463,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+9"
+        },
+        {
+          "product_id": 10,
+          "product_name": "Product 10",
+          "category": "Sports",
+          "price": 2068.4782652613812,
+          "rating": 3.935889610644602,
+          "predicted_rating": 4.219239477689349,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+10"
+        }
+      ]
+    },
+    {
+      "user_id": 5,
+      "name": "Customer 5",
+      "email": "customer5@example.com",
+      "recommendations": [
+        {
+          "product_id": 1,
+          "product_name": "Product 1",
+          "category": "Sports",
+          "price": 3286.836307399977,
+          "rating": 4.256704693791512,
+          "predicted_rating": 4.088932326604214,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+1"
+        },
+        {
+          "product_id": 2,
+          "product_name": "Product 2",
+          "category": "Toys",
+          "price": 1518.3583204533215,
+          "rating": 4.033149338634739,
+          "predicted_rating": 4.760462054492656,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+2"
+        },
+        {
+          "product_id": 3,
+          "product_name": "Product 3",
+          "category": "Toys",
+          "price": 4655.5728844208315,
+          "rating": 4.432327405478613,
+          "predicted_rating": 4.3393079146960405,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+3"
+        },
+        {
+          "product_id": 4,
+          "product_name": "Product 4",
+          "category": "Sports",
+          "price": 2516.1668439758687,
+          "rating": 3.6590542112457,
+          "predicted_rating": 4.312941791339483,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+4"
+        },
+        {
+          "product_id": 5,
+          "product_name": "Product 5",
+          "category": "Books",
+          "price": 4394.052752018884,
+          "rating": 4.014339559692912,
+          "predicted_rating": 3.690692249279145,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+5"
+        },
+        {
+          "product_id": 6,
+          "product_name": "Product 6",
+          "category": "Toys",
+          "price": 857.2058182750537,
+          "rating": 4.942939803710316,
+          "predicted_rating": 4.574327718340772,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+6"
+        },
+        {
+          "product_id": 7,
+          "product_name": "Product 7",
+          "category": "Toys",
+          "price": 2478.3616444031727,
+          "rating": 3.592827582432819,
+          "predicted_rating": 4.16774770981732,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+7"
+        },
+        {
+          "product_id": 8,
+          "product_name": "Product 8",
+          "category": "Sports",
+          "price": 2303.344313506519,
+          "rating": 3.5503166679227065,
+          "predicted_rating": 3.858784676381733,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+8"
+        },
+        {
+          "product_id": 9,
+          "product_name": "Product 9",
+          "category": "Fashion",
+          "price": 3483.9517294530174,
+          "rating": 4.568823366967209,
+          "predicted_rating": 4.374785641242788,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+9"
+        },
+        {
+          "product_id": 10,
+          "product_name": "Product 10",
+          "category": "Fashion",
+          "price": 2542.994196870167,
+          "rating": 4.676961951139933,
+          "predicted_rating": 4.837438040301101,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+10"
+        }
+      ]
+    },
+    {
+      "user_id": 6,
+      "name": "Customer 6",
+      "email": "customer6@example.com",
+      "recommendations": [
+        {
+          "product_id": 1,
+          "product_name": "Product 1",
+          "category": "Sports",
+          "price": 2935.68381958892,
+          "rating": 4.062131703040891,
+          "predicted_rating": 4.4993870173552954,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+1"
+        },
+        {
+          "product_id": 2,
+          "product_name": "Product 2",
+          "category": "Beauty",
+          "price": 4748.947664156156,
+          "rating": 4.075650777365292,
+          "predicted_rating": 3.8325202610652416,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+2"
+        },
+        {
+          "product_id": 3,
+          "product_name": "Product 3",
+          "category": "Toys",
+          "price": 4205.726486915505,
+          "rating": 3.694096350309746,
+          "predicted_rating": 4.312855660427083,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+3"
+        },
+        {
+          "product_id": 4,
+          "product_name": "Product 4",
+          "category": "Food",
+          "price": 2277.9979041505394,
+          "rating": 4.3355697378956135,
+          "predicted_rating": 4.840663193971874,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+4"
+        },
+        {
+          "product_id": 5,
+          "product_name": "Product 5",
+          "category": "Toys",
+          "price": 1068.7239587398203,
+          "rating": 4.852338243195618,
+          "predicted_rating": 4.925062910705364,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+5"
+        },
+        {
+          "product_id": 6,
+          "product_name": "Product 6",
+          "category": "Automotive",
+          "price": 2498.5707617289363,
+          "rating": 4.253343923443355,
+          "predicted_rating": 4.509702747589879,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+6"
+        },
+        {
+          "product_id": 7,
+          "product_name": "Product 7",
+          "category": "Food",
+          "price": 2744.1126383763662,
+          "rating": 3.8698360139494827,
+          "predicted_rating": 3.824024819852674,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+7"
+        },
+        {
+          "product_id": 8,
+          "product_name": "Product 8",
+          "category": "Food",
+          "price": 2499.4229925204286,
+          "rating": 4.2048019230621,
+          "predicted_rating": 3.802830640070213,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+8"
+        },
+        {
+          "product_id": 9,
+          "product_name": "Product 9",
+          "category": "Automotive",
+          "price": 549.5000415160796,
+          "rating": 4.478353765569492,
+          "predicted_rating": 3.624172806672425,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+9"
+        },
+        {
+          "product_id": 10,
+          "product_name": "Product 10",
+          "category": "Beauty",
+          "price": 3566.412744369843,
+          "rating": 3.588523444202117,
+          "predicted_rating": 4.787071204279393,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+10"
+        }
+      ]
+    },
+    {
+      "user_id": 7,
+      "name": "Customer 7",
+      "email": "customer7@example.com",
+      "recommendations": [
+        {
+          "product_id": 1,
+          "product_name": "Product 1",
+          "category": "Electronics",
+          "price": 3245.0063367710886,
+          "rating": 3.545371049989736,
+          "predicted_rating": 4.610459524833554,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+1"
+        },
+        {
+          "product_id": 2,
+          "product_name": "Product 2",
+          "category": "Books",
+          "price": 3684.634789462905,
+          "rating": 3.600236218063532,
+          "predicted_rating": 4.574546093683871,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+2"
+        },
+        {
+          "product_id": 3,
+          "product_name": "Product 3",
+          "category": "Beauty",
+          "price": 3366.8042364095722,
+          "rating": 4.059391670754218,
+          "predicted_rating": 4.305831223360237,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+3"
+        },
+        {
+          "product_id": 4,
+          "product_name": "Product 4",
+          "category": "Fashion",
+          "price": 2838.4570037078265,
+          "rating": 4.003821059553459,
+          "predicted_rating": 4.00870427431066,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+4"
+        },
+        {
+          "product_id": 5,
+          "product_name": "Product 5",
+          "category": "Sports",
+          "price": 3704.95385663449,
+          "rating": 3.656103455327635,
+          "predicted_rating": 4.410515613712578,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+5"
+        },
+        {
+          "product_id": 6,
+          "product_name": "Product 6",
+          "category": "Books",
+          "price": 3716.204061912561,
+          "rating": 4.7261293458946545,
+          "predicted_rating": 3.890514237658836,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+6"
+        },
+        {
+          "product_id": 7,
+          "product_name": "Product 7",
+          "category": "Beauty",
+          "price": 1694.3828720242539,
+          "rating": 4.425596870498564,
+          "predicted_rating": 3.7279429928373973,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+7"
+        },
+        {
+          "product_id": 8,
+          "product_name": "Product 8",
+          "category": "Food",
+          "price": 4914.864378219466,
+          "rating": 4.41907868815548,
+          "predicted_rating": 3.6391367944137505,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+8"
+        },
+        {
+          "product_id": 9,
+          "product_name": "Product 9",
+          "category": "Automotive",
+          "price": 3218.4454562161327,
+          "rating": 4.208203267580003,
+          "predicted_rating": 4.141350515696244,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+9"
+        },
+        {
+          "product_id": 10,
+          "product_name": "Product 10",
+          "category": "Books",
+          "price": 1464.1698392965495,
+          "rating": 4.660117912314789,
+          "predicted_rating": 3.6114733735550857,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+10"
+        }
+      ]
+    },
+    {
+      "user_id": 8,
+      "name": "Customer 8",
+      "email": "customer8@example.com",
+      "recommendations": [
+        {
+          "product_id": 1,
+          "product_name": "Product 1",
+          "category": "Home & Garden",
+          "price": 2605.7071211727157,
+          "rating": 4.54660684226641,
+          "predicted_rating": 4.739593376348148,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+1"
+        },
+        {
+          "product_id": 2,
+          "product_name": "Product 2",
+          "category": "Home & Garden",
+          "price": 1421.476812654613,
+          "rating": 4.996119240760324,
+          "predicted_rating": 4.915638633830836,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+2"
+        },
+        {
+          "product_id": 3,
+          "product_name": "Product 3",
+          "category": "Sports",
+          "price": 2794.9327118387005,
+          "rating": 4.53938938357608,
+          "predicted_rating": 4.003217877095929,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+3"
+        },
+        {
+          "product_id": 4,
+          "product_name": "Product 4",
+          "category": "Home & Garden",
+          "price": 1587.9783859613142,
+          "rating": 4.911391346332991,
+          "predicted_rating": 3.666968829320316,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+4"
+        },
+        {
+          "product_id": 5,
+          "product_name": "Product 5",
+          "category": "Fashion",
+          "price": 3791.2323406553996,
+          "rating": 4.81591298051051,
+          "predicted_rating": 4.958289848287167,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+5"
+        },
+        {
+          "product_id": 6,
+          "product_name": "Product 6",
+          "category": "Beauty",
+          "price": 870.8250375945863,
+          "rating": 4.098143508778319,
+          "predicted_rating": 3.743423627195834,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+6"
+        },
+        {
+          "product_id": 7,
+          "product_name": "Product 7",
+          "category": "Food",
+          "price": 1504.3190039765814,
+          "rating": 3.601185963216714,
+          "predicted_rating": 4.7002532693086145,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+7"
+        },
+        {
+          "product_id": 8,
+          "product_name": "Product 8",
+          "category": "Books",
+          "price": 3818.526837468208,
+          "rating": 4.58548727657844,
+          "predicted_rating": 3.7271046683795594,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+8"
+        },
+        {
+          "product_id": 9,
+          "product_name": "Product 9",
+          "category": "Fashion",
+          "price": 1355.2752960856155,
+          "rating": 3.570547799555333,
+          "predicted_rating": 3.862982400397244,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+9"
+        },
+        {
+          "product_id": 10,
+          "product_name": "Product 10",
+          "category": "Beauty",
+          "price": 2776.5629252922877,
+          "rating": 4.340316671153328,
+          "predicted_rating": 4.805369953930623,
+          "image_url": "https://via.placeholder.com/300x200?text=Product+10"
+        }
+      ]
+    }
+  ],
+  "trending_products": [
+    {
+      "product_id": 1,
+      "name": "Product 1",
+      "category": "Automotive",
+      "price": 962.6869357066056,
+      "rating": 4.896653823806143,
+      "image_url": "https://via.placeholder.com/300x200?text=Product+1",
+      "recent_orders": 86,
+      "trending_score": 89.3596853531921
+    },
+    {
+      "product_id": 2,
+      "name": "Product 2",
+      "category": "Home & Garden",
+      "price": 2697.988209877853,
+      "rating": 4.336890108593682,
+      "image_url": "https://via.placeholder.com/300x200?text=Product+2",
+      "recent_orders": 150,
+      "trending_score": 72.54540181113722
+    },
+    {
+      "product_id": 3,
+      "name": "Product 3",
+      "category": "Books",
+      "price": 4348.262963691251,
+      "rating": 3.598245535895648,
+      "image_url": "https://via.placeholder.com/300x200?text=Product+3",
+      "recent_orders": 124,
+      "trending_score": 67.59408007195225
+    },
+    {
+      "product_id": 4,
+      "name": "Product 4",
+      "category": "Fashion",
+      "price": 4756.389780714579,
+      "rating": 3.7326827760321466,
+      "image_url": "https://via.placeholder.com/300x200?text=Product+4",
+      "recent_orders": 62,
+      "trending_score": 52.416488925708904
+    },
+    {
+      "product_id": 5,
+      "name": "Product 5",
+      "category": "Books",
+      "price": 4592.65270724852,
+      "rating": 4.424659526628201,
+      "image_url": "https://via.placeholder.com/300x200?text=Product+5",
+      "recent_orders": 84,
+      "trending_score": 52.09952060087606
+    },
+    {
+      "product_id": 6,
+      "name": "Product 6",
+      "category": "Home & Garden",
+      "price": 4261.21704639247,
+      "rating": 4.722749084347037,
+      "image_url": "https://via.placeholder.com/300x200?text=Product+6",
+      "recent_orders": 88,
+      "trending_score": 94.73834635431004
+    },
+    {
+      "product_id": 7,
+      "name": "Product 7",
+      "category": "Electronics",
+      "price": 2288.1941726788386,
+      "rating": 4.822277730342662,
+      "image_url": "https://via.placeholder.com/300x200?text=Product+7",
+      "recent_orders": 113,
+      "trending_score": 87.17377174173265
+    },
+    {
+      "product_id": 8,
+      "name": "Product 8",
+      "category": "Automotive",
+      "price": 1662.9398064759544,
+      "rating": 3.9774526795984557,
+      "image_url": "https://via.placeholder.com/300x200?text=Product+8",
+      "recent_orders": 176,
+      "trending_score": 97.35863731615413
+    },
+    {
+      "product_id": 9,
+      "name": "Product 9",
+      "category": "Food",
+      "price": 530.7619331767494,
+      "rating": 4.922763630760059,
+      "image_url": "https://via.placeholder.com/300x200?text=Product+9",
+      "recent_orders": 63,
+      "trending_score": 66.37143293954314
+    },
+    {
+      "product_id": 10,
+      "name": "Product 10",
+      "category": "Automotive",
+      "price": 2436.042395540303,
+      "rating": 4.649556772834218,
+      "image_url": "https://via.placeholder.com/300x200?text=Product+10",
+      "recent_orders": 169,
+      "trending_score": 82.35650224897643
+    },
+    {
+      "product_id": 11,
+      "name": "Product 11",
+      "category": "Fashion",
+      "price": 4746.971310705413,
+      "rating": 4.977696772469152,
+      "image_url": "https://via.placeholder.com/300x200?text=Product+11",
+      "recent_orders": 192,
+      "trending_score": 54.63314974206768
+    },
+    {
+      "product_id": 12,
+      "name": "Product 12",
+      "category": "Automotive",
+      "price": 4733.159597614098,
+      "rating": 3.5998116465601755,
+      "image_url": "https://via.placeholder.com/300x200?text=Product+12",
+      "recent_orders": 98,
+      "trending_score": 61.319387242698404
+    },
+    {
+      "product_id": 13,
+      "name": "Product 13",
+      "category": "Automotive",
+      "price": 920.8259122610698,
+      "rating": 4.032612515784763,
+      "image_url": "https://via.placeholder.com/300x200?text=Product+13",
+      "recent_orders": 199,
+      "trending_score": 84.2469273153028
+    },
+    {
+      "product_id": 14,
+      "name": "Product 14",
+      "category": "Fashion",
+      "price": 4604.742549104761,
+      "rating": 4.127844822910016,
+      "image_url": "https://via.placeholder.com/300x200?text=Product+14",
+      "recent_orders": 141,
+      "trending_score": 89.4186096822655
+    },
+    {
+      "product_id": 15,
+      "name": "Product 15",
+      "category": "Automotive",
+      "price": 2731.0550917117685,
+      "rating": 4.016255797417294,
+      "image_url": "https://via.placeholder.com/300x200?text=Product+15",
+      "recent_orders": 95,
+      "trending_score": 83.00124208894623
+    },
+    {
+      "product_id": 16,
+      "name": "Product 16",
+      "category": "Beauty",
+      "price": 3480.81401051849,
+      "rating": 4.146024143350637,
+      "image_url": "https://via.placeholder.com/300x200?text=Product+16",
+      "recent_orders": 156,
+      "trending_score": 77.1846041623177
+    },
+    {
+      "product_id": 17,
+      "name": "Product 17",
+      "category": "Books",
+      "price": 862.2392891537277,
+      "rating": 4.064662758512044,
+      "image_url": "https://via.placeholder.com/300x200?text=Product+17",
+      "recent_orders": 117,
+      "trending_score": 91.86509981346259
+    },
+    {
+      "product_id": 18,
+      "name": "Product 18",
+      "category": "Beauty",
+      "price": 3856.0728257953338,
+      "rating": 4.780772418310741,
+      "image_url": "https://via.placeholder.com/300x200?text=Product+18",
+      "recent_orders": 170,
+      "trending_score": 54.28744703023934
+    },
+    {
+      "product_id": 19,
+      "name": "Product 19",
+      "category": "Books",
+      "price": 3231.120592790875,
+      "rating": 4.88095273747598,
+      "image_url": "https://via.placeholder.com/300x200?text=Product+19",
+      "recent_orders": 182,
+      "trending_score": 76.81318582956571
+    },
+    {
+      "product_id": 20,
+      "name": "Product 20",
+      "category": "Beauty",
+      "price": 4034.064329325464,
+      "rating": 3.700045560232386,
+      "image_url": "https://via.placeholder.com/300x200?text=Product+20",
+      "recent_orders": 115,
+      "trending_score": 74.51217128118432
+    }
+  ]
+}
